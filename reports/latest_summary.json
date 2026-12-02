@@ -1,373 +1,313 @@
 {
-  "timestamp": "2026-12-01 11:32 UTC",
+  "timestamp": "2026-12-02 12:16 UTC",
   "version": "v1-sniper",
   "sport": "football_only",
-  "arbitrages_found": 16,
-  "value_bets_found": 53,
-  "best_arb_margin": 2.174,
-  "best_value_edge": 9.85,
+  "arbitrages_found": 18,
+  "value_bets_found": 23,
+  "best_arb_margin": 1.428,
+  "best_value_edge": 6.85,
   "arbitrages": [
     {
       "type": "ARBITRAGE",
-      "event_id": "9629fcc970336d106d144eaa25cec853",
-      "league": "EPL",
-      "match": "Liverpool vs Sunderland",
-      "commence": "2026-12-02T19:30:00Z",
+      "event_id": "e0e928315b7daa85f25d40219a120598",
+      "league": "UEFA Europa League",
+      "match": "Real Sociedad vs Torreense",
+      "commence": "2026-12-10T20:00:00Z",
       "market": "h2h",
-      "margin_pct": 2.174,
-      "guaranteed_profit": 21.74,
+      "margin_pct": 1.428,
+      "guaranteed_profit": 14.28,
       "stakes": {
-        "Liverpool": {
-          "bookmaker": "GTbets",
-          "odds": 1.38,
-          "stake_pct": 74.07,
-          "stake_amount": 740.74
-        },
-        "Sunderland": {
-          "bookmaker": "Betfair",
-          "odds": 11.5,
-          "stake_pct": 8.89,
-          "stake_amount": 88.89
+        "Torreense": {
+          "bookmaker": "Pinnacle",
+          "odds": 14.91,
+          "stake_pct": 6.8,
+          "stake_amount": 68.04
         },
         "Draw": {
-          "bookmaker": "Smarkets",
-          "odds": 6.0,
-          "stake_pct": 17.04,
-          "stake_amount": 170.37
-        }
-      },
-      "num_bookmakers": 42,
-      "found_at": "2026-12-01T11:32:10.846344+00:00"
-    },
-    {
-      "type": "ARBITRAGE",
-      "event_id": "11e1b8546651036ec5c70eb8e91bb622",
-      "league": "Serie A - Italy",
-      "match": "Frosinone vs Inter Milan",
-      "commence": "2026-12-05T17:00:00Z",
-      "market": "h2h",
-      "margin_pct": 1.273,
-      "guaranteed_profit": 12.73,
-      "stakes": {
-        "Inter Milan": {
+          "bookmaker": "Unibet (NL)",
+          "odds": 8.0,
+          "stake_pct": 12.68,
+          "stake_amount": 126.81
+        },
+        "Real Sociedad": {
           "bookmaker": "1xBet",
-          "odds": 1.55,
-          "stake_pct": 65.35,
-          "stake_amount": 653.48
-        },
-        "Frosinone": {
-          "bookmaker": "Unibet (SE)",
-          "odds": 6.0,
-          "stake_pct": 16.88,
-          "stake_amount": 168.82
-        },
-        "Draw": {
-          "bookmaker": "Smarkets",
-          "odds": 5.7,
-          "stake_pct": 17.77,
-          "stake_amount": 177.7
+          "odds": 1.26,
+          "stake_pct": 80.51,
+          "stake_amount": 805.15
         }
       },
-      "num_bookmakers": 41,
-      "found_at": "2026-12-01T11:32:10.848980+00:00"
+      "num_bookmakers": 33,
+      "found_at": "2026-12-02T12:16:16.976317+00:00"
     },
     {
       "type": "ARBITRAGE",
-      "event_id": "c37eddcccf96c6e365db48d92361243e",
+      "event_id": "02ef18ded1d7ed2c53c83802f1b260a4",
       "league": "UEFA Champions League",
-      "match": "Aston Villa vs Paris Saint Germain",
+      "match": "ŠK Slovan Bratislava vs Shakhtar Donetsk",
+      "commence": "2026-12-09T17:45:00Z",
+      "market": "h2h",
+      "margin_pct": 1.404,
+      "guaranteed_profit": 14.04,
+      "stakes": {
+        "Shakhtar Donetsk": {
+          "bookmaker": "1xBet",
+          "odds": 1.75,
+          "stake_pct": 57.96,
+          "stake_amount": 579.57
+        },
+        "ŠK Slovan Bratislava": {
+          "bookmaker": "Unibet (NL)",
+          "odds": 5.2,
+          "stake_pct": 19.5,
+          "stake_amount": 195.05
+        },
+        "Draw": {
+          "bookmaker": "Betfair",
+          "odds": 4.5,
+          "stake_pct": 22.54,
+          "stake_amount": 225.39
+        }
+      },
+      "num_bookmakers": 36,
+      "found_at": "2026-12-02T12:16:16.973870+00:00"
+    },
+    {
+      "type": "ARBITRAGE",
+      "event_id": "a57d8cacc423d2a63545b240790dcdba",
+      "league": "Serie A - Italy",
+      "match": "Monza vs Como",
+      "commence": "2026-12-05T14:00:00Z",
+      "market": "h2h",
+      "margin_pct": 1.338,
+      "guaranteed_profit": 13.38,
+      "stakes": {
+        "Como": {
+          "bookmaker": "1xBet",
+          "odds": 1.49,
+          "stake_pct": 68.02,
+          "stake_amount": 680.24
+        },
+        "Monza": {
+          "bookmaker": "Pinnacle",
+          "odds": 8.0,
+          "stake_pct": 12.67,
+          "stake_amount": 126.7
+        },
+        "Draw": {
+          "bookmaker": "Unibet (UK)",
+          "odds": 5.25,
+          "stake_pct": 19.31,
+          "stake_amount": 193.06
+        }
+      },
+      "num_bookmakers": 43,
+      "found_at": "2026-12-02T12:16:16.964848+00:00"
+    },
+    {
+      "type": "ARBITRAGE",
+      "event_id": "87632464088d5ba058a6778feb2dc1a7",
+      "league": "UEFA Champions League",
+      "match": "Bayern Munich vs Slavia Praha",
       "commence": "2026-12-08T20:00:00Z",
       "market": "h2h",
-      "margin_pct": 1.19,
-      "guaranteed_profit": 11.9,
+      "margin_pct": 1.224,
+      "guaranteed_profit": 12.24,
       "stakes": {
-        "Draw": {
-          "bookmaker": "Unibet (NL)",
-          "odds": 4.35,
-          "stake_pct": 23.27,
-          "stake_amount": 232.65
-        },
-        "Aston Villa": {
-          "bookmaker": "Unibet (NL)",
-          "odds": 3.95,
-          "stake_pct": 25.62,
-          "stake_amount": 256.21
-        },
-        "Paris Saint Germain": {
-          "bookmaker": "Betfair",
-          "odds": 1.98,
-          "stake_pct": 51.11,
-          "stake_amount": 511.13
-        }
-      },
-      "num_bookmakers": 37,
-      "found_at": "2026-12-01T11:32:10.857724+00:00"
-    },
-    {
-      "type": "ARBITRAGE",
-      "event_id": "836ad618789e171f7357649ce8e62b49",
-      "league": "EPL",
-      "match": "Chelsea vs Crystal Palace",
-      "commence": "2026-12-02T19:30:00Z",
-      "market": "h2h",
-      "margin_pct": 1.1,
-      "guaranteed_profit": 11.0,
-      "stakes": {
-        "Crystal Palace": {
-          "bookmaker": "Smarkets",
-          "odds": 5.8,
-          "stake_pct": 17.43,
-          "stake_amount": 174.33
-        },
-        "Draw": {
+        "Bayern Munich": {
           "bookmaker": "Unibet (SE)",
-          "odds": 4.75,
-          "stake_pct": 21.29,
-          "stake_amount": 212.87
+          "odds": 1.21,
+          "stake_pct": 83.67,
+          "stake_amount": 836.69
         },
-        "Chelsea": {
-          "bookmaker": "GTbets",
-          "odds": 1.65,
-          "stake_pct": 61.28,
-          "stake_amount": 612.8
+        "Slavia Praha": {
+          "bookmaker": "Nordic Bet",
+          "odds": 17.5,
+          "stake_pct": 5.79,
+          "stake_amount": 57.85
+        },
+        "Draw": {
+          "bookmaker": "Matchbook",
+          "odds": 9.6,
+          "stake_pct": 10.55,
+          "stake_amount": 105.46
         }
       },
-      "num_bookmakers": 42,
-      "found_at": "2026-12-01T11:32:10.845694+00:00"
+      "num_bookmakers": 38,
+      "found_at": "2026-12-02T12:16:16.973378+00:00"
     },
     {
       "type": "ARBITRAGE",
-      "event_id": "7a3763ed676aa657abff78f841bb851c",
-      "league": "Serie A - Italy",
-      "match": "Bologna vs AS Roma",
-      "commence": "2026-12-04T19:45:00Z",
+      "event_id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
+      "league": "La Liga - Spain",
+      "match": "Real Sociedad vs Real Madrid",
+      "commence": "2026-12-02T18:00:00Z",
       "market": "h2h",
-      "margin_pct": 1.06,
-      "guaranteed_profit": 10.6,
+      "margin_pct": 1.198,
+      "guaranteed_profit": 11.98,
       "stakes": {
-        "Bologna": {
-          "bookmaker": "Betfair",
-          "odds": 5.2,
-          "stake_pct": 19.44,
-          "stake_amount": 194.37
-        },
         "Draw": {
-          "bookmaker": "Coolbet",
-          "odds": 4.25,
-          "stake_pct": 23.78,
-          "stake_amount": 237.82
+          "bookmaker": "Smarkets",
+          "odds": 5.9,
+          "stake_pct": 17.15,
+          "stake_amount": 171.55
         },
-        "AS Roma": {
-          "bookmaker": "1xBet",
-          "odds": 1.78,
-          "stake_pct": 56.78,
-          "stake_amount": 567.82
+        "Real Madrid": {
+          "bookmaker": "Ladbrokes",
+          "odds": 1.48,
+          "stake_pct": 68.39,
+          "stake_amount": 683.87
+        },
+        "Real Sociedad": {
+          "bookmaker": "Unibet (SE)",
+          "odds": 7.0,
+          "stake_pct": 14.46,
+          "stake_amount": 144.59
         }
       },
-      "num_bookmakers": 42,
-      "found_at": "2026-12-01T11:32:10.848647+00:00"
+      "num_bookmakers": 38,
+      "found_at": "2026-12-02T12:16:16.966948+00:00"
     }
   ],
   "value_bets": [
     {
       "type": "VALUE_BET",
-      "event_id": "142ab5c4e101ef1b5f5213d6d686ef2e",
-      "league": "Bundesliga - Germany",
-      "match": "Werder Bremen vs Bayer Leverkusen",
-      "commence": "2026-12-13T18:30:00Z",
+      "event_id": "ae879dadcd548f1a496b6751b4d85bff",
+      "league": "La Liga - Spain",
+      "match": "Alavés vs Espanyol",
+      "commence": "2026-12-04T20:00:00Z",
       "market": "h2h",
-      "outcome": "Draw",
-      "bookmaker": "1xBet",
-      "odds": 4.26,
-      "fair_odds": 3.878,
-      "true_prob_pct": 25.79,
-      "implied_prob_pct": 23.47,
-      "edge_pct": 9.85,
-      "kelly_stake_pct": 0.76,
-      "suggested_stake": 7.55,
-      "expected_value": 9.85,
-      "confidence": "ALTA",
-      "found_at": "2026-12-01T11:32:10.855332+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "3baadc83020fffc88db62884a1069b73",
-      "league": "Bundesliga - Germany",
-      "match": "1. FC Köln vs RB Leipzig",
-      "commence": "2026-12-12T14:30:00Z",
-      "market": "h2h",
-      "outcome": "Draw",
-      "bookmaker": "1xBet",
-      "odds": 4.41,
-      "fair_odds": 4.049,
-      "true_prob_pct": 24.7,
-      "implied_prob_pct": 22.68,
-      "edge_pct": 8.91,
-      "kelly_stake_pct": 0.65,
-      "suggested_stake": 6.53,
-      "expected_value": 8.91,
-      "confidence": "ALTA",
-      "found_at": "2026-12-01T11:32:10.854776+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "2de9daab886f1298c62e23c7439b5a81",
-      "league": "UEFA Champions League",
-      "match": "VfB Stuttgart vs Lille",
-      "commence": "2026-12-09T20:00:00Z",
-      "market": "h2h",
-      "outcome": "Lille",
-      "bookmaker": "1xBet",
-      "odds": 4.51,
-      "fair_odds": 4.144,
-      "true_prob_pct": 24.13,
-      "implied_prob_pct": 22.17,
-      "edge_pct": 8.83,
-      "kelly_stake_pct": 0.63,
-      "suggested_stake": 6.29,
-      "expected_value": 8.83,
-      "confidence": "ALTA",
-      "found_at": "2026-12-01T11:32:10.859431+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "2de9daab886f1298c62e23c7439b5a81",
-      "league": "UEFA Champions League",
-      "match": "VfB Stuttgart vs Lille",
-      "commence": "2026-12-09T20:00:00Z",
-      "market": "h2h",
-      "outcome": "Lille",
-      "bookmaker": "Unibet (NL)",
+      "outcome": "Espanyol",
+      "bookmaker": "Smarkets",
       "odds": 4.5,
-      "fair_odds": 4.144,
-      "true_prob_pct": 24.13,
+      "fair_odds": 4.211,
+      "true_prob_pct": 23.74,
       "implied_prob_pct": 22.22,
-      "edge_pct": 8.59,
-      "kelly_stake_pct": 0.61,
-      "suggested_stake": 6.14,
-      "expected_value": 8.59,
-      "confidence": "ALTA",
-      "found_at": "2026-12-01T11:32:10.859450+00:00"
+      "edge_pct": 6.85,
+      "kelly_stake_pct": 0.49,
+      "suggested_stake": 4.89,
+      "expected_value": 6.85,
+      "confidence": "MEDIA",
+      "found_at": "2026-12-02T12:16:16.967219+00:00"
     },
     {
       "type": "VALUE_BET",
-      "event_id": "2de9daab886f1298c62e23c7439b5a81",
-      "league": "UEFA Champions League",
-      "match": "VfB Stuttgart vs Lille",
-      "commence": "2026-12-09T20:00:00Z",
+      "event_id": "ae879dadcd548f1a496b6751b4d85bff",
+      "league": "La Liga - Spain",
+      "match": "Alavés vs Espanyol",
+      "commence": "2026-12-04T20:00:00Z",
       "market": "h2h",
-      "outcome": "Lille",
-      "bookmaker": "Unibet (SE)",
+      "outcome": "Espanyol",
+      "bookmaker": "Betfair",
       "odds": 4.5,
-      "fair_odds": 4.144,
-      "true_prob_pct": 24.13,
+      "fair_odds": 4.211,
+      "true_prob_pct": 23.74,
       "implied_prob_pct": 22.22,
-      "edge_pct": 8.59,
-      "kelly_stake_pct": 0.61,
-      "suggested_stake": 6.14,
-      "expected_value": 8.59,
-      "confidence": "ALTA",
-      "found_at": "2026-12-01T11:32:10.859455+00:00"
+      "edge_pct": 6.85,
+      "kelly_stake_pct": 0.49,
+      "suggested_stake": 4.89,
+      "expected_value": 6.85,
+      "confidence": "MEDIA",
+      "found_at": "2026-12-02T12:16:16.967226+00:00"
     },
     {
       "type": "VALUE_BET",
-      "event_id": "be2b45def43d95fa2344420b4290e22c",
-      "league": "UEFA Champions League",
-      "match": "Napoli vs Club Brugge",
-      "commence": "2026-12-08T20:00:00Z",
+      "event_id": "ae879dadcd548f1a496b6751b4d85bff",
+      "league": "La Liga - Spain",
+      "match": "Alavés vs Espanyol",
+      "commence": "2026-12-04T20:00:00Z",
       "market": "h2h",
-      "outcome": "Club Brugge",
-      "bookmaker": "Unibet (NL)",
-      "odds": 4.3,
-      "fair_odds": 3.96,
-      "true_prob_pct": 25.25,
-      "implied_prob_pct": 23.26,
-      "edge_pct": 8.58,
-      "kelly_stake_pct": 0.65,
-      "suggested_stake": 6.5,
-      "expected_value": 8.58,
-      "confidence": "ALTA",
-      "found_at": "2026-12-01T11:32:10.858229+00:00"
+      "outcome": "Espanyol",
+      "bookmaker": "Betfair",
+      "odds": 4.5,
+      "fair_odds": 4.211,
+      "true_prob_pct": 23.74,
+      "implied_prob_pct": 22.22,
+      "edge_pct": 6.85,
+      "kelly_stake_pct": 0.49,
+      "suggested_stake": 4.89,
+      "expected_value": 6.85,
+      "confidence": "MEDIA",
+      "found_at": "2026-12-02T12:16:16.967232+00:00"
     },
     {
       "type": "VALUE_BET",
-      "event_id": "be2b45def43d95fa2344420b4290e22c",
+      "event_id": "ae879dadcd548f1a496b6751b4d85bff",
+      "league": "La Liga - Spain",
+      "match": "Alavés vs Espanyol",
+      "commence": "2026-12-04T20:00:00Z",
+      "market": "h2h",
+      "outcome": "Espanyol",
+      "bookmaker": "Matchbook",
+      "odds": 4.5,
+      "fair_odds": 4.211,
+      "true_prob_pct": 23.74,
+      "implied_prob_pct": 22.22,
+      "edge_pct": 6.85,
+      "kelly_stake_pct": 0.49,
+      "suggested_stake": 4.89,
+      "expected_value": 6.85,
+      "confidence": "MEDIA",
+      "found_at": "2026-12-02T12:16:16.967237+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "afc6d69dfe736e86d3cab235f91c2c27",
       "league": "UEFA Champions League",
-      "match": "Napoli vs Club Brugge",
+      "match": "Manchester United vs RB Leipzig",
       "commence": "2026-12-08T20:00:00Z",
       "market": "h2h",
-      "outcome": "Club Brugge",
+      "outcome": "RB Leipzig",
       "bookmaker": "Unibet (SE)",
-      "odds": 4.3,
-      "fair_odds": 3.96,
-      "true_prob_pct": 25.25,
-      "implied_prob_pct": 23.26,
-      "edge_pct": 8.58,
-      "kelly_stake_pct": 0.65,
-      "suggested_stake": 6.5,
-      "expected_value": 8.58,
-      "confidence": "ALTA",
-      "found_at": "2026-12-01T11:32:10.858235+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "be2b45def43d95fa2344420b4290e22c",
-      "league": "UEFA Champions League",
-      "match": "Napoli vs Club Brugge",
-      "commence": "2026-12-08T20:00:00Z",
-      "market": "h2h",
-      "outcome": "Club Brugge",
-      "bookmaker": "1xBet",
-      "odds": 4.21,
-      "fair_odds": 3.96,
-      "true_prob_pct": 25.25,
-      "implied_prob_pct": 23.75,
-      "edge_pct": 6.3,
+      "odds": 3.75,
+      "fair_odds": 3.558,
+      "true_prob_pct": 28.11,
+      "implied_prob_pct": 26.67,
+      "edge_pct": 5.4,
       "kelly_stake_pct": 0.49,
       "suggested_stake": 4.91,
-      "expected_value": 6.3,
+      "expected_value": 5.4,
       "confidence": "MEDIA",
-      "found_at": "2026-12-01T11:32:10.858202+00:00"
+      "found_at": "2026-12-02T12:16:16.973675+00:00"
     },
     {
       "type": "VALUE_BET",
-      "event_id": "3baadc83020fffc88db62884a1069b73",
-      "league": "Bundesliga - Germany",
-      "match": "1. FC Köln vs RB Leipzig",
-      "commence": "2026-12-12T14:30:00Z",
-      "market": "h2h",
-      "outcome": "Draw",
-      "bookmaker": "Marathon Bet",
-      "odds": 4.3,
-      "fair_odds": 4.049,
-      "true_prob_pct": 24.7,
-      "implied_prob_pct": 23.26,
-      "edge_pct": 6.2,
-      "kelly_stake_pct": 0.47,
-      "suggested_stake": 4.69,
-      "expected_value": 6.2,
-      "confidence": "MEDIA",
-      "found_at": "2026-12-01T11:32:10.854782+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "2de9daab886f1298c62e23c7439b5a81",
+      "event_id": "afc6d69dfe736e86d3cab235f91c2c27",
       "league": "UEFA Champions League",
-      "match": "VfB Stuttgart vs Lille",
-      "commence": "2026-12-09T20:00:00Z",
+      "match": "Manchester United vs RB Leipzig",
+      "commence": "2026-12-08T20:00:00Z",
       "market": "h2h",
-      "outcome": "Lille",
-      "bookmaker": "GTbets",
-      "odds": 4.4,
-      "fair_odds": 4.144,
-      "true_prob_pct": 24.13,
-      "implied_prob_pct": 22.73,
-      "edge_pct": 6.18,
-      "kelly_stake_pct": 0.45,
-      "suggested_stake": 4.54,
-      "expected_value": 6.18,
+      "outcome": "RB Leipzig",
+      "bookmaker": "Unibet (NL)",
+      "odds": 3.75,
+      "fair_odds": 3.558,
+      "true_prob_pct": 28.11,
+      "implied_prob_pct": 26.67,
+      "edge_pct": 5.4,
+      "kelly_stake_pct": 0.49,
+      "suggested_stake": 4.91,
+      "expected_value": 5.4,
       "confidence": "MEDIA",
-      "found_at": "2026-12-01T11:32:10.859399+00:00"
+      "found_at": "2026-12-02T12:16:16.973680+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "cd691e8b28d5b604d02299341205b52c",
+      "league": "EPL",
+      "match": "Tottenham Hotspur vs Arsenal",
+      "commence": "2026-12-06T16:30:00Z",
+      "market": "h2h",
+      "outcome": "Tottenham Hotspur",
+      "bookmaker": "Smarkets",
+      "odds": 3.95,
+      "fair_odds": 3.753,
+      "true_prob_pct": 26.64,
+      "implied_prob_pct": 25.32,
+      "edge_pct": 5.24,
+      "kelly_stake_pct": 0.44,
+      "suggested_stake": 4.44,
+      "expected_value": 5.24,
+      "confidence": "MEDIA",
+      "found_at": "2026-12-02T12:16:16.964599+00:00"
     }
   ]
 }
