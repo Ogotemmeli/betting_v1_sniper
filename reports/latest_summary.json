@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-04 09:06 UTC",
+  "timestamp": "2026-12-04 19:37 UTC",
   "version": "v1-sniper",
   "sport": "football_only",
-  "arbitrages_found": 32,
-  "value_bets_found": 85,
+  "arbitrages_found": 35,
+  "value_bets_found": 91,
   "best_arb_margin": 2.242,
-  "best_value_edge": 11.05,
+  "best_value_edge": 11.1,
   "arbitrages": [
     {
       "type": "ARBITRAGE",
@@ -37,7 +37,7 @@
         }
       },
       "num_bookmakers": 31,
-      "found_at": "2026-12-04T09:06:59.249974+00:00"
+      "found_at": "2026-12-04T19:37:17.970803+00:00"
     },
     {
       "type": "ARBITRAGE",
@@ -46,30 +46,30 @@
       "match": "Bayern Munich vs SC Paderborn",
       "commence": "2026-12-04T19:30:00Z",
       "market": "h2h",
-      "margin_pct": 2.143,
-      "guaranteed_profit": 21.43,
+      "margin_pct": 2.222,
+      "guaranteed_profit": 22.22,
       "stakes": {
+        "Bayern Munich": {
+          "bookmaker": "Coolbet",
+          "odds": 1.25,
+          "stake_pct": 81.82,
+          "stake_amount": 818.18
+        },
         "SC Paderborn": {
           "bookmaker": "Betfair",
-          "odds": 20.0,
-          "stake_pct": 5.11,
-          "stake_amount": 51.09
-        },
-        "Bayern Munich": {
-          "bookmaker": "GTbets",
-          "odds": 1.2,
-          "stake_pct": 85.16,
-          "stake_amount": 851.58
+          "odds": 15.0,
+          "stake_pct": 6.82,
+          "stake_amount": 68.18
         },
         "Draw": {
-          "bookmaker": "1xBet",
-          "odds": 10.5,
-          "stake_pct": 9.73,
-          "stake_amount": 97.32
+          "bookmaker": "Sky Bet",
+          "odds": 9.0,
+          "stake_pct": 11.36,
+          "stake_amount": 113.64
         }
       },
       "num_bookmakers": 40,
-      "found_at": "2026-12-04T09:06:59.247752+00:00"
+      "found_at": "2026-12-04T19:37:17.969378+00:00"
     },
     {
       "type": "ARBITRAGE",
@@ -101,71 +101,71 @@
         }
       },
       "num_bookmakers": 34,
-      "found_at": "2026-12-04T09:06:59.257883+00:00"
+      "found_at": "2026-12-04T19:37:17.975663+00:00"
     },
     {
       "type": "ARBITRAGE",
-      "event_id": "a57d8cacc423d2a63545b240790dcdba",
-      "league": "Serie A - Italy",
-      "match": "Monza vs Como",
-      "commence": "2026-12-05T14:00:00Z",
-      "market": "h2h",
-      "margin_pct": 1.934,
-      "guaranteed_profit": 19.34,
-      "stakes": {
-        "Monza": {
-          "bookmaker": "Betfair",
-          "odds": 8.4,
-          "stake_pct": 12.14,
-          "stake_amount": 121.39
-        },
-        "Como": {
-          "bookmaker": "1xBet",
-          "odds": 1.49,
-          "stake_pct": 68.44,
-          "stake_amount": 684.37
-        },
-        "Draw": {
-          "bookmaker": "Unibet (UK)",
-          "odds": 5.25,
-          "stake_pct": 19.42,
-          "stake_amount": 194.23
-        }
-      },
-      "num_bookmakers": 42,
-      "found_at": "2026-12-04T09:06:59.242541+00:00"
-    },
-    {
-      "type": "ARBITRAGE",
-      "event_id": "dce7c3c907eb304c1884dc9f87ecda2f",
+      "event_id": "378d4432ce400c83859123281c1189de",
       "league": "La Liga - Spain",
-      "match": "Sevilla vs Málaga",
-      "commence": "2026-12-07T20:00:00Z",
+      "match": "Villarreal vs Real Sociedad",
+      "commence": "2026-12-05T17:30:00Z",
       "market": "h2h",
-      "margin_pct": 1.462,
-      "guaranteed_profit": 14.62,
+      "margin_pct": 2.073,
+      "guaranteed_profit": 20.73,
       "stakes": {
-        "Málaga": {
-          "bookmaker": "Matchbook",
-          "odds": 8.4,
-          "stake_pct": 12.08,
-          "stake_amount": 120.81
+        "Villarreal": {
+          "bookmaker": "Smarkets",
+          "odds": 1.99,
+          "stake_pct": 51.32,
+          "stake_amount": 513.15
         },
-        "Sevilla": {
+        "Real Sociedad": {
           "bookmaker": "1xBet",
-          "odds": 1.51,
-          "stake_pct": 67.21,
-          "stake_amount": 672.08
+          "odds": 4.0,
+          "stake_pct": 25.53,
+          "stake_amount": 255.29
         },
         "Draw": {
-          "bookmaker": "Betfair",
-          "odds": 4.9,
-          "stake_pct": 20.71,
-          "stake_amount": 207.11
+          "bookmaker": "1xBet",
+          "odds": 4.41,
+          "stake_pct": 23.16,
+          "stake_amount": 231.56
         }
       },
-      "num_bookmakers": 37,
-      "found_at": "2026-12-04T09:06:59.246674+00:00"
+      "num_bookmakers": 38,
+      "found_at": "2026-12-04T19:37:17.968012+00:00"
+    },
+    {
+      "type": "ARBITRAGE",
+      "event_id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
+      "league": "Ligue 1 - France",
+      "match": "Toulouse vs Paris Saint Germain",
+      "commence": "2026-12-04T19:45:00Z",
+      "market": "h2h",
+      "margin_pct": 2.041,
+      "guaranteed_profit": 20.41,
+      "stakes": {
+        "Draw": {
+          "bookmaker": "Betfair",
+          "odds": 6.0,
+          "stake_pct": 17.01,
+          "stake_amount": 170.14
+        },
+        "Toulouse": {
+          "bookmaker": "Smarkets",
+          "odds": 9.2,
+          "stake_pct": 11.1,
+          "stake_amount": 110.96
+        },
+        "Paris Saint Germain": {
+          "bookmaker": "GTbets",
+          "odds": 1.42,
+          "stake_pct": 71.89,
+          "stake_amount": 718.9
+        }
+      },
+      "num_bookmakers": 39,
+      "found_at": "2026-12-04T19:37:17.970971+00:00"
     }
   ],
   "value_bets": [
@@ -179,15 +179,15 @@
       "outcome": "Parma",
       "bookmaker": "Betfred (UK)",
       "odds": 5.0,
-      "fair_odds": 4.503,
-      "true_prob_pct": 22.21,
+      "fair_odds": 4.5,
+      "true_prob_pct": 22.22,
       "implied_prob_pct": 20.0,
-      "edge_pct": 11.05,
+      "edge_pct": 11.1,
       "kelly_stake_pct": 0.69,
-      "suggested_stake": 6.91,
-      "expected_value": 11.05,
+      "suggested_stake": 6.94,
+      "expected_value": 11.1,
       "confidence": "ALTA",
-      "found_at": "2026-12-04T09:06:59.244778+00:00"
+      "found_at": "2026-12-04T19:37:17.967395+00:00"
     },
     {
       "type": "VALUE_BET",
@@ -199,15 +199,15 @@
       "outcome": "Parma",
       "bookmaker": "Unibet (NL)",
       "odds": 5.0,
-      "fair_odds": 4.503,
-      "true_prob_pct": 22.21,
+      "fair_odds": 4.5,
+      "true_prob_pct": 22.22,
       "implied_prob_pct": 20.0,
-      "edge_pct": 11.05,
+      "edge_pct": 11.1,
       "kelly_stake_pct": 0.69,
-      "suggested_stake": 6.91,
-      "expected_value": 11.05,
+      "suggested_stake": 6.94,
+      "expected_value": 11.1,
       "confidence": "ALTA",
-      "found_at": "2026-12-04T09:06:59.244800+00:00"
+      "found_at": "2026-12-04T19:37:17.967408+00:00"
     },
     {
       "type": "VALUE_BET",
@@ -219,55 +219,15 @@
       "outcome": "Parma",
       "bookmaker": "1xBet",
       "odds": 4.99,
-      "fair_odds": 4.503,
-      "true_prob_pct": 22.21,
+      "fair_odds": 4.5,
+      "true_prob_pct": 22.22,
       "implied_prob_pct": 20.04,
-      "edge_pct": 10.83,
+      "edge_pct": 10.88,
       "kelly_stake_pct": 0.68,
-      "suggested_stake": 6.78,
-      "expected_value": 10.83,
+      "suggested_stake": 6.82,
+      "expected_value": 10.88,
       "confidence": "ALTA",
-      "found_at": "2026-12-04T09:06:59.244767+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "937d5d2a271843f9e36240ad5adde19d",
-      "league": "Ligue 1 - France",
-      "match": "Angers vs Strasbourg",
-      "commence": "2026-12-12T19:45:00Z",
-      "market": "h2h",
-      "outcome": "Angers",
-      "bookmaker": "LeoVegas (SE)",
-      "odds": 4.4,
-      "fair_odds": 4.03,
-      "true_prob_pct": 24.81,
-      "implied_prob_pct": 22.73,
-      "edge_pct": 9.18,
-      "kelly_stake_pct": 0.68,
-      "suggested_stake": 6.75,
-      "expected_value": 9.18,
-      "confidence": "ALTA",
-      "found_at": "2026-12-04T09:06:59.251866+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "937d5d2a271843f9e36240ad5adde19d",
-      "league": "Ligue 1 - France",
-      "match": "Angers vs Strasbourg",
-      "commence": "2026-12-12T19:45:00Z",
-      "market": "h2h",
-      "outcome": "Angers",
-      "bookmaker": "Unibet (SE)",
-      "odds": 4.4,
-      "fair_odds": 4.03,
-      "true_prob_pct": 24.81,
-      "implied_prob_pct": 22.73,
-      "edge_pct": 9.18,
-      "kelly_stake_pct": 0.68,
-      "suggested_stake": 6.75,
-      "expected_value": 9.18,
-      "confidence": "ALTA",
-      "found_at": "2026-12-04T09:06:59.251874+00:00"
+      "found_at": "2026-12-04T19:37:17.967390+00:00"
     },
     {
       "type": "VALUE_BET",
@@ -279,15 +239,15 @@
       "outcome": "Parma",
       "bookmaker": "Tipico",
       "odds": 4.9,
-      "fair_odds": 4.503,
-      "true_prob_pct": 22.21,
+      "fair_odds": 4.5,
+      "true_prob_pct": 22.22,
       "implied_prob_pct": 20.41,
-      "edge_pct": 8.83,
+      "edge_pct": 8.88,
       "kelly_stake_pct": 0.57,
-      "suggested_stake": 5.66,
-      "expected_value": 8.83,
+      "suggested_stake": 5.69,
+      "expected_value": 8.88,
       "confidence": "ALTA",
-      "found_at": "2026-12-04T09:06:59.244761+00:00"
+      "found_at": "2026-12-04T19:37:17.967386+00:00"
     },
     {
       "type": "VALUE_BET",
@@ -299,15 +259,15 @@
       "outcome": "1. FC Köln",
       "bookmaker": "Unibet (SE)",
       "odds": 4.0,
-      "fair_odds": 3.701,
-      "true_prob_pct": 27.02,
+      "fair_odds": 3.703,
+      "true_prob_pct": 27.0,
       "implied_prob_pct": 25.0,
-      "edge_pct": 8.08,
+      "edge_pct": 8.02,
       "kelly_stake_pct": 0.67,
-      "suggested_stake": 6.73,
-      "expected_value": 8.08,
+      "suggested_stake": 6.68,
+      "expected_value": 8.02,
       "confidence": "ALTA",
-      "found_at": "2026-12-04T09:06:59.249328+00:00"
+      "found_at": "2026-12-04T19:37:17.970382+00:00"
     },
     {
       "type": "VALUE_BET",
@@ -319,15 +279,15 @@
       "outcome": "Parma",
       "bookmaker": "Marathon Bet",
       "odds": 4.85,
-      "fair_odds": 4.503,
-      "true_prob_pct": 22.21,
+      "fair_odds": 4.5,
+      "true_prob_pct": 22.22,
       "implied_prob_pct": 20.62,
-      "edge_pct": 7.72,
+      "edge_pct": 7.77,
       "kelly_stake_pct": 0.5,
-      "suggested_stake": 5.01,
-      "expected_value": 7.72,
+      "suggested_stake": 5.05,
+      "expected_value": 7.77,
       "confidence": "MEDIA",
-      "found_at": "2026-12-04T09:06:59.244754+00:00"
+      "found_at": "2026-12-04T19:37:17.967381+00:00"
     },
     {
       "type": "VALUE_BET",
@@ -339,35 +299,75 @@
       "outcome": "Parma",
       "bookmaker": "Betsson",
       "odds": 4.85,
-      "fair_odds": 4.503,
-      "true_prob_pct": 22.21,
+      "fair_odds": 4.5,
+      "true_prob_pct": 22.22,
       "implied_prob_pct": 20.62,
-      "edge_pct": 7.72,
+      "edge_pct": 7.77,
       "kelly_stake_pct": 0.5,
-      "suggested_stake": 5.01,
-      "expected_value": 7.72,
+      "suggested_stake": 5.05,
+      "expected_value": 7.77,
       "confidence": "MEDIA",
-      "found_at": "2026-12-04T09:06:59.244813+00:00"
+      "found_at": "2026-12-04T19:37:17.967416+00:00"
     },
     {
       "type": "VALUE_BET",
-      "event_id": "8355d2b362515c39c6512b7ae68a9ee1",
-      "league": "Ligue 1 - France",
-      "match": "Paris Saint Germain vs Paris FC",
-      "commence": "2026-12-12T16:15:00Z",
+      "event_id": "3baadc83020fffc88db62884a1069b73",
+      "league": "Bundesliga - Germany",
+      "match": "1. FC Köln vs RB Leipzig",
+      "commence": "2026-12-12T14:30:00Z",
       "market": "h2h",
       "outcome": "Draw",
-      "bookmaker": "Betway",
-      "odds": 5.0,
-      "fair_odds": 4.649,
-      "true_prob_pct": 21.51,
-      "implied_prob_pct": 20.0,
-      "edge_pct": 7.56,
-      "kelly_stake_pct": 0.47,
-      "suggested_stake": 4.72,
-      "expected_value": 7.56,
+      "bookmaker": "1xBet",
+      "odds": 4.41,
+      "fair_odds": 4.105,
+      "true_prob_pct": 24.36,
+      "implied_prob_pct": 22.68,
+      "edge_pct": 7.43,
+      "kelly_stake_pct": 0.54,
+      "suggested_stake": 5.45,
+      "expected_value": 7.43,
       "confidence": "MEDIA",
-      "found_at": "2026-12-04T09:06:59.251670+00:00"
+      "found_at": "2026-12-04T19:37:17.970405+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "2c8e89da011b4cea07b855999e1af51d",
+      "league": "EPL",
+      "match": "Arsenal vs Bournemouth",
+      "commence": "2026-12-13T14:00:00Z",
+      "market": "h2h",
+      "outcome": "Draw",
+      "bookmaker": "Unibet (SE)",
+      "odds": 4.5,
+      "fair_odds": 4.205,
+      "true_prob_pct": 23.78,
+      "implied_prob_pct": 22.22,
+      "edge_pct": 7.01,
+      "kelly_stake_pct": 0.5,
+      "suggested_stake": 5.01,
+      "expected_value": 7.01,
+      "confidence": "MEDIA",
+      "found_at": "2026-12-04T19:37:17.965295+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "2c8e89da011b4cea07b855999e1af51d",
+      "league": "EPL",
+      "match": "Arsenal vs Bournemouth",
+      "commence": "2026-12-13T14:00:00Z",
+      "market": "h2h",
+      "outcome": "Draw",
+      "bookmaker": "Unibet (NL)",
+      "odds": 4.5,
+      "fair_odds": 4.205,
+      "true_prob_pct": 23.78,
+      "implied_prob_pct": 22.22,
+      "edge_pct": 7.01,
+      "kelly_stake_pct": 0.5,
+      "suggested_stake": 5.01,
+      "expected_value": 7.01,
+      "confidence": "MEDIA",
+      "found_at": "2026-12-04T19:37:17.965303+00:00"
     }
   ]
 }
