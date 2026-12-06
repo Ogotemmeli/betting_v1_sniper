@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-05 22:55 UTC",
+  "timestamp": "2026-12-06 03:43 UTC",
   "version": "v1-sniper",
   "sport": "football_only",
-  "arbitrages_found": 23,
-  "value_bets_found": 78,
+  "arbitrages_found": 25,
+  "value_bets_found": 60,
   "best_arb_margin": 1.885,
-  "best_value_edge": 14.4,
+  "best_value_edge": 14.37,
   "arbitrages": [
     {
       "type": "ARBITRAGE",
@@ -17,11 +17,11 @@
       "margin_pct": 1.885,
       "guaranteed_profit": 18.85,
       "stakes": {
-        "Real Sociedad": {
-          "bookmaker": "1xBet",
-          "odds": 1.26,
-          "stake_pct": 80.89,
-          "stake_amount": 808.9
+        "Draw": {
+          "bookmaker": "Unibet (NL)",
+          "odds": 8.0,
+          "stake_pct": 12.74,
+          "stake_amount": 127.4
         },
         "Torreense": {
           "bookmaker": "Smarkets",
@@ -29,15 +29,15 @@
           "stake_pct": 6.37,
           "stake_amount": 63.7
         },
-        "Draw": {
-          "bookmaker": "Unibet (NL)",
-          "odds": 8.0,
-          "stake_pct": 12.74,
-          "stake_amount": 127.4
+        "Real Sociedad": {
+          "bookmaker": "1xBet",
+          "odds": 1.26,
+          "stake_pct": 80.89,
+          "stake_amount": 808.9
         }
       },
       "num_bookmakers": 34,
-      "found_at": "2026-12-05T22:55:51.768119+00:00"
+      "found_at": "2026-12-06T03:43:32.533639+00:00"
     },
     {
       "type": "ARBITRAGE",
@@ -49,17 +49,17 @@
       "margin_pct": 1.795,
       "guaranteed_profit": 17.95,
       "stakes": {
-        "Cagliari": {
-          "bookmaker": "Unibet (SE)",
-          "odds": 5.6,
-          "stake_pct": 18.18,
-          "stake_amount": 181.84
-        },
         "Fiorentina": {
           "bookmaker": "Smarkets",
           "odds": 1.76,
           "stake_pct": 57.86,
           "stake_amount": 578.57
+        },
+        "Cagliari": {
+          "bookmaker": "Unibet (SE)",
+          "odds": 5.6,
+          "stake_pct": 18.18,
+          "stake_amount": 181.84
         },
         "Draw": {
           "bookmaker": "Unibet (SE)",
@@ -69,7 +69,39 @@
         }
       },
       "num_bookmakers": 42,
-      "found_at": "2026-12-05T22:55:51.757594+00:00"
+      "found_at": "2026-12-06T03:43:32.522507+00:00"
+    },
+    {
+      "type": "ARBITRAGE",
+      "event_id": "c9c3058395e023c35505d79c505f7c23",
+      "league": "UEFA Champions League",
+      "match": "AS Roma vs Sporting Lisbon",
+      "commence": "2026-12-08T20:00:00Z",
+      "market": "h2h",
+      "margin_pct": 1.759,
+      "guaranteed_profit": 17.59,
+      "stakes": {
+        "AS Roma": {
+          "bookmaker": "1xBet",
+          "odds": 1.61,
+          "stake_pct": 63.22,
+          "stake_amount": 632.24
+        },
+        "Sporting Lisbon": {
+          "bookmaker": "Matchbook",
+          "odds": 6.2,
+          "stake_pct": 16.42,
+          "stake_amount": 164.18
+        },
+        "Draw": {
+          "bookmaker": "Matchbook",
+          "odds": 5.0,
+          "stake_pct": 20.36,
+          "stake_amount": 203.58
+        }
+      },
+      "num_bookmakers": 38,
+      "found_at": "2026-12-06T03:43:32.529359+00:00"
     },
     {
       "type": "ARBITRAGE",
@@ -101,7 +133,7 @@
         }
       },
       "num_bookmakers": 34,
-      "found_at": "2026-12-05T22:55:51.761925+00:00"
+      "found_at": "2026-12-06T03:43:32.527150+00:00"
     },
     {
       "type": "ARBITRAGE",
@@ -113,6 +145,12 @@
       "margin_pct": 1.546,
       "guaranteed_profit": 15.46,
       "stakes": {
+        "Tottenham Hotspur": {
+          "bookmaker": "Betfair",
+          "odds": 1.83,
+          "stake_pct": 55.5,
+          "stake_amount": 555.03
+        },
         "Draw": {
           "bookmaker": "Unibet (SE)",
           "odds": 4.2,
@@ -124,48 +162,10 @@
           "odds": 5.0,
           "stake_pct": 20.31,
           "stake_amount": 203.14
-        },
-        "Tottenham Hotspur": {
-          "bookmaker": "Betfair",
-          "odds": 1.83,
-          "stake_pct": 55.5,
-          "stake_amount": 555.03
         }
       },
       "num_bookmakers": 34,
-      "found_at": "2026-12-05T22:55:51.756220+00:00"
-    },
-    {
-      "type": "ARBITRAGE",
-      "event_id": "dce7c3c907eb304c1884dc9f87ecda2f",
-      "league": "La Liga - Spain",
-      "match": "Sevilla vs Málaga",
-      "commence": "2026-12-07T20:00:00Z",
-      "market": "h2h",
-      "margin_pct": 1.462,
-      "guaranteed_profit": 14.62,
-      "stakes": {
-        "Sevilla": {
-          "bookmaker": "1xBet",
-          "odds": 1.51,
-          "stake_pct": 67.21,
-          "stake_amount": 672.08
-        },
-        "Málaga": {
-          "bookmaker": "Betfair",
-          "odds": 8.4,
-          "stake_pct": 12.08,
-          "stake_amount": 120.81
-        },
-        "Draw": {
-          "bookmaker": "Smarkets",
-          "odds": 4.9,
-          "stake_pct": 20.71,
-          "stake_amount": 207.11
-        }
-      },
-      "num_bookmakers": 38,
-      "found_at": "2026-12-05T22:55:51.759570+00:00"
+      "found_at": "2026-12-06T03:43:32.521037+00:00"
     }
   ],
   "value_bets": [
@@ -179,15 +179,15 @@
       "outcome": "Draw",
       "bookmaker": "1xBet",
       "odds": 4.67,
-      "fair_odds": 4.082,
-      "true_prob_pct": 24.5,
+      "fair_odds": 4.083,
+      "true_prob_pct": 24.49,
       "implied_prob_pct": 21.41,
-      "edge_pct": 14.4,
+      "edge_pct": 14.37,
       "kelly_stake_pct": 0.98,
-      "suggested_stake": 9.81,
-      "expected_value": 14.4,
+      "suggested_stake": 9.79,
+      "expected_value": 14.37,
       "confidence": "ALTA",
-      "found_at": "2026-12-05T22:55:51.756547+00:00"
+      "found_at": "2026-12-06T03:43:32.521390+00:00"
     },
     {
       "type": "VALUE_BET",
@@ -199,15 +199,15 @@
       "outcome": "Fulham",
       "bookmaker": "1xBet",
       "odds": 4.78,
-      "fair_odds": 4.271,
-      "true_prob_pct": 23.41,
+      "fair_odds": 4.268,
+      "true_prob_pct": 23.43,
       "implied_prob_pct": 20.92,
-      "edge_pct": 11.91,
+      "edge_pct": 11.99,
       "kelly_stake_pct": 0.79,
-      "suggested_stake": 7.88,
-      "expected_value": 11.91,
+      "suggested_stake": 7.93,
+      "expected_value": 11.99,
       "confidence": "ALTA",
-      "found_at": "2026-12-05T22:55:51.756625+00:00"
+      "found_at": "2026-12-06T03:43:32.521507+00:00"
     },
     {
       "type": "VALUE_BET",
@@ -219,75 +219,15 @@
       "outcome": "Draw",
       "bookmaker": "Marathon Bet",
       "odds": 4.55,
-      "fair_odds": 4.082,
-      "true_prob_pct": 24.5,
+      "fair_odds": 4.083,
+      "true_prob_pct": 24.49,
       "implied_prob_pct": 21.98,
-      "edge_pct": 11.46,
-      "kelly_stake_pct": 0.81,
-      "suggested_stake": 8.07,
-      "expected_value": 11.46,
+      "edge_pct": 11.43,
+      "kelly_stake_pct": 0.8,
+      "suggested_stake": 8.05,
+      "expected_value": 11.43,
       "confidence": "ALTA",
-      "found_at": "2026-12-05T22:55:51.756488+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "f6f4ca507cfce97686f1805091e6e4d2",
-      "league": "Serie A - Italy",
-      "match": "Parma vs Fiorentina",
-      "commence": "2026-12-13T17:00:00Z",
-      "market": "h2h",
-      "outcome": "Parma",
-      "bookmaker": "Betfred (UK)",
-      "odds": 5.0,
-      "fair_odds": 4.499,
-      "true_prob_pct": 22.23,
-      "implied_prob_pct": 20.0,
-      "edge_pct": 11.15,
-      "kelly_stake_pct": 0.7,
-      "suggested_stake": 6.97,
-      "expected_value": 11.15,
-      "confidence": "ALTA",
-      "found_at": "2026-12-05T22:55:51.758498+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "f6f4ca507cfce97686f1805091e6e4d2",
-      "league": "Serie A - Italy",
-      "match": "Parma vs Fiorentina",
-      "commence": "2026-12-13T17:00:00Z",
-      "market": "h2h",
-      "outcome": "Parma",
-      "bookmaker": "Unibet (NL)",
-      "odds": 5.0,
-      "fair_odds": 4.499,
-      "true_prob_pct": 22.23,
-      "implied_prob_pct": 20.0,
-      "edge_pct": 11.15,
-      "kelly_stake_pct": 0.7,
-      "suggested_stake": 6.97,
-      "expected_value": 11.15,
-      "confidence": "ALTA",
-      "found_at": "2026-12-05T22:55:51.758518+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "f6f4ca507cfce97686f1805091e6e4d2",
-      "league": "Serie A - Italy",
-      "match": "Parma vs Fiorentina",
-      "commence": "2026-12-13T17:00:00Z",
-      "market": "h2h",
-      "outcome": "Parma",
-      "bookmaker": "1xBet",
-      "odds": 4.99,
-      "fair_odds": 4.499,
-      "true_prob_pct": 22.23,
-      "implied_prob_pct": 20.04,
-      "edge_pct": 10.93,
-      "kelly_stake_pct": 0.68,
-      "suggested_stake": 6.85,
-      "expected_value": 10.93,
-      "confidence": "ALTA",
-      "found_at": "2026-12-05T22:55:51.758492+00:00"
+      "found_at": "2026-12-06T03:43:32.521323+00:00"
     },
     {
       "type": "VALUE_BET",
@@ -299,15 +239,15 @@
       "outcome": "Draw",
       "bookmaker": "Betfred (UK)",
       "odds": 4.5,
-      "fair_odds": 4.082,
-      "true_prob_pct": 24.5,
+      "fair_odds": 4.083,
+      "true_prob_pct": 24.49,
       "implied_prob_pct": 22.22,
-      "edge_pct": 10.23,
+      "edge_pct": 10.2,
       "kelly_stake_pct": 0.73,
-      "suggested_stake": 7.31,
-      "expected_value": 10.23,
+      "suggested_stake": 7.29,
+      "expected_value": 10.2,
       "confidence": "ALTA",
-      "found_at": "2026-12-05T22:55:51.756521+00:00"
+      "found_at": "2026-12-06T03:43:32.521361+00:00"
     },
     {
       "type": "VALUE_BET",
@@ -319,15 +259,15 @@
       "outcome": "Draw",
       "bookmaker": "Winamax (DE)",
       "odds": 4.5,
-      "fair_odds": 4.082,
-      "true_prob_pct": 24.5,
+      "fair_odds": 4.083,
+      "true_prob_pct": 24.49,
       "implied_prob_pct": 22.22,
-      "edge_pct": 10.23,
+      "edge_pct": 10.2,
       "kelly_stake_pct": 0.73,
-      "suggested_stake": 7.31,
-      "expected_value": 10.23,
+      "suggested_stake": 7.29,
+      "expected_value": 10.2,
       "confidence": "ALTA",
-      "found_at": "2026-12-05T22:55:51.756527+00:00"
+      "found_at": "2026-12-06T03:43:32.521371+00:00"
     },
     {
       "type": "VALUE_BET",
@@ -339,15 +279,15 @@
       "outcome": "Draw",
       "bookmaker": "Bet Victor",
       "odds": 4.5,
-      "fair_odds": 4.082,
-      "true_prob_pct": 24.5,
+      "fair_odds": 4.083,
+      "true_prob_pct": 24.49,
       "implied_prob_pct": 22.22,
-      "edge_pct": 10.23,
+      "edge_pct": 10.2,
       "kelly_stake_pct": 0.73,
-      "suggested_stake": 7.31,
-      "expected_value": 10.23,
+      "suggested_stake": 7.29,
+      "expected_value": 10.2,
       "confidence": "ALTA",
-      "found_at": "2026-12-05T22:55:51.756561+00:00"
+      "found_at": "2026-12-06T03:43:32.521402+00:00"
     },
     {
       "type": "VALUE_BET",
@@ -359,15 +299,75 @@
       "outcome": "Draw",
       "bookmaker": "Betano (UK)",
       "odds": 4.5,
-      "fair_odds": 4.082,
-      "true_prob_pct": 24.5,
+      "fair_odds": 4.083,
+      "true_prob_pct": 24.49,
       "implied_prob_pct": 22.22,
-      "edge_pct": 10.23,
+      "edge_pct": 10.2,
       "kelly_stake_pct": 0.73,
-      "suggested_stake": 7.31,
-      "expected_value": 10.23,
+      "suggested_stake": 7.29,
+      "expected_value": 10.2,
       "confidence": "ALTA",
-      "found_at": "2026-12-05T22:55:51.756566+00:00"
+      "found_at": "2026-12-06T03:43:32.521410+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "66284619d2539becc21eabc92bcfdc67",
+      "league": "EPL",
+      "match": "Leeds United vs Fulham",
+      "commence": "2026-12-19T15:00:00Z",
+      "market": "h2h",
+      "outcome": "Fulham",
+      "bookmaker": "Marathon Bet",
+      "odds": 4.65,
+      "fair_odds": 4.268,
+      "true_prob_pct": 23.43,
+      "implied_prob_pct": 21.51,
+      "edge_pct": 8.95,
+      "kelly_stake_pct": 0.61,
+      "suggested_stake": 6.13,
+      "expected_value": 8.95,
+      "confidence": "ALTA",
+      "found_at": "2026-12-06T03:43:32.521522+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "66284619d2539becc21eabc92bcfdc67",
+      "league": "EPL",
+      "match": "Leeds United vs Fulham",
+      "commence": "2026-12-19T15:00:00Z",
+      "market": "h2h",
+      "outcome": "Fulham",
+      "bookmaker": "Betfred (UK)",
+      "odds": 4.6,
+      "fair_odds": 4.268,
+      "true_prob_pct": 23.43,
+      "implied_prob_pct": 21.74,
+      "edge_pct": 7.78,
+      "kelly_stake_pct": 0.54,
+      "suggested_stake": 5.4,
+      "expected_value": 7.78,
+      "confidence": "MEDIA",
+      "found_at": "2026-12-06T03:43:32.521516+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "f5e520d67f4c776f3b24ba967e835d4c",
+      "league": "EPL",
+      "match": "Bournemouth vs Coventry City",
+      "commence": "2026-12-19T15:00:00Z",
+      "market": "h2h",
+      "outcome": "Draw",
+      "bookmaker": "Paddy Power",
+      "odds": 4.4,
+      "fair_odds": 4.083,
+      "true_prob_pct": 24.49,
+      "implied_prob_pct": 22.73,
+      "edge_pct": 7.76,
+      "kelly_stake_pct": 0.57,
+      "suggested_stake": 5.7,
+      "expected_value": 7.76,
+      "confidence": "MEDIA",
+      "found_at": "2026-12-06T03:43:32.521378+00:00"
     }
   ]
 }
