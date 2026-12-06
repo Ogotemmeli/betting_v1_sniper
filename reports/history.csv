@@ -10185,3 +10185,97 @@ timestamp,type,match,league,market,edge_pct,confidence,suggested_stake,details
 2026-12-06 03:43 UTC,VALUE_BET,Leeds United vs Fulham,EPL,h2h,3.09,BASSA,2.27,Fulham@4.4 (888sport)
 2026-12-06 03:43 UTC,VALUE_BET,Leeds United vs Fulham,EPL,h2h,3.09,BASSA,2.27,Fulham@4.4 (LeoVegas)
 2026-12-06 03:43 UTC,VALUE_BET,1. FC Köln vs RB Leipzig,Bundesliga - Germany,h2h,3.05,BASSA,2.59,1. FC Köln@3.95 (Unibet (NL))
+2026-12-06 16:51 UTC,ARBITRAGE,Athletic Bilbao vs Real Madrid,La Liga - Spain,h2h,4.858,SURE,48.58,"{""Real Madrid"": {""bookmaker"": ""BoyleSports"", ""odds"": 4.2, ""stake_pct"": 25.03, ""stake_amount"": 250.25}, ""Athletic Bilbao"": {""bookmaker"": ""Tipico"", ""odds"": 4.3, ""stake_pct"": 24.44, ""stake_amount"": 244.43}, ""Draw"": {""bookmaker"": ""Betfair"", ""odds"": 2.08, ""stake_pct"": 50.53, ""stake_amount"": 505.32}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Tottenham Hotspur vs Arsenal,EPL,h2h,3.034,SURE,30.34,"{""Arsenal"": {""bookmaker"": ""Ladbrokes"", ""odds"": 2.05, ""stake_pct"": 50.31, ""stake_amount"": 503.07}, ""Draw"": {""bookmaker"": ""Sky Bet"", ""odds"": 3.6, ""stake_pct"": 28.65, ""stake_amount"": 286.47}, ""Tottenham Hotspur"": {""bookmaker"": ""Betfair"", ""odds"": 4.9, ""stake_pct"": 21.05, ""stake_amount"": 210.47}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Real Sociedad vs Torreense,UEFA Europa League,h2h,2.074,SURE,20.74,"{""Torreense"": {""bookmaker"": ""Betfair"", ""odds"": 16.5, ""stake_pct"": 6.19, ""stake_amount"": 61.89}, ""Draw"": {""bookmaker"": ""Unibet (NL)"", ""odds"": 8.0, ""stake_pct"": 12.76, ""stake_amount"": 127.65}, ""Real Sociedad"": {""bookmaker"": ""1xBet"", ""odds"": 1.26, ""stake_pct"": 81.05, ""stake_amount"": 810.46}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Fulham vs Brentford,EPL,h2h,1.904,SURE,19.04,"{""Fulham"": {""bookmaker"": ""Betfair"", ""odds"": 3.0, ""stake_pct"": 33.98, ""stake_amount"": 339.8}, ""Brentford"": {""bookmaker"": ""Unibet (SE)"", ""odds"": 2.65, ""stake_pct"": 38.47, ""stake_amount"": 384.68}, ""Draw"": {""bookmaker"": ""Unibet (SE)"", ""odds"": 3.7, ""stake_pct"": 27.55, ""stake_amount"": 275.52}}"
+2026-12-06 16:51 UTC,ARBITRAGE,TSG Hoffenheim vs Bayern Munich,Bundesliga - Germany,h2h,1.677,SURE,16.77,"{""TSG Hoffenheim"": {""bookmaker"": ""Unibet (SE)"", ""odds"": 6.4, ""stake_pct"": 15.89, ""stake_amount"": 158.92}, ""Bayern Munich"": {""bookmaker"": ""1xBet"", ""odds"": 1.55, ""stake_pct"": 65.62, ""stake_amount"": 656.17}, ""Draw"": {""bookmaker"": ""Unibet (SE)"", ""odds"": 5.5, ""stake_pct"": 18.49, ""stake_amount"": 184.92}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Real Madrid vs CA Osasuna,La Liga - Spain,h2h,1.612,SURE,16.12,"{""Real Madrid"": {""bookmaker"": ""1xBet"", ""odds"": 1.19, ""stake_pct"": 85.41, ""stake_amount"": 854.11}, ""Draw"": {""bookmaker"": ""Betfair"", ""odds"": 11.0, ""stake_pct"": 9.24, ""stake_amount"": 92.4}, ""CA Osasuna"": {""bookmaker"": ""Betfair"", ""odds"": 19.0, ""stake_pct"": 5.35, ""stake_amount"": 53.49}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Bayern Munich vs Slavia Praha,UEFA Champions League,h2h,1.587,SURE,15.87,"{""Slavia Praha"": {""bookmaker"": ""Nordic Bet"", ""odds"": 18.0, ""stake_pct"": 5.65, ""stake_amount"": 56.45}, ""Bayern Munich"": {""bookmaker"": ""GTbets"", ""odds"": 1.2, ""stake_pct"": 84.68, ""stake_amount"": 846.77}, ""Draw"": {""bookmaker"": ""Betfair"", ""odds"": 10.5, ""stake_pct"": 9.68, ""stake_amount"": 96.77}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Lecce vs Sassuolo,Serie A - Italy,h2h,1.376,SURE,13.76,"{""Draw"": {""bookmaker"": ""Matchbook"", ""odds"": 3.75, ""stake_pct"": 27.04, ""stake_amount"": 270.39}, ""Sassuolo"": {""bookmaker"": ""Betfair"", ""odds"": 2.74, ""stake_pct"": 37.01, ""stake_amount"": 370.06}, ""Lecce"": {""bookmaker"": ""1xBet"", ""odds"": 2.82, ""stake_pct"": 35.96, ""stake_amount"": 359.56}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Real Betis vs Como,UEFA Champions League,h2h,1.147,SURE,11.47,"{""Real Betis"": {""bookmaker"": ""Betfair"", ""odds"": 2.9, ""stake_pct"": 34.88, ""stake_amount"": 348.83}, ""Como"": {""bookmaker"": ""1xBet"", ""odds"": 2.54, ""stake_pct"": 39.83, ""stake_amount"": 398.27}, ""Draw"": {""bookmaker"": ""Unibet (SE)"", ""odds"": 4.0, ""stake_pct"": 25.29, ""stake_amount"": 252.9}}"
+2026-12-06 16:51 UTC,ARBITRAGE,AS Roma vs Sporting Lisbon,UEFA Champions League,h2h,1.102,SURE,11.02,"{""AS Roma"": {""bookmaker"": ""Unibet (SE)"", ""odds"": 1.55, ""stake_pct"": 65.23, ""stake_amount"": 652.35}, ""Sporting Lisbon"": {""bookmaker"": ""Smarkets"", ""odds"": 6.6, ""stake_pct"": 15.32, ""stake_amount"": 153.2}, ""Draw"": {""bookmaker"": ""Betfair"", ""odds"": 5.2, ""stake_pct"": 19.44, ""stake_amount"": 194.45}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Viking FK vs Feyenoord,UEFA Champions League,h2h,1.048,SURE,10.48,"{""Draw"": {""bookmaker"": ""Smarkets"", ""odds"": 4.2, ""stake_pct"": 24.06, ""stake_amount"": 240.62}, ""Viking FK"": {""bookmaker"": ""GTbets"", ""odds"": 2.57, ""stake_pct"": 39.32, ""stake_amount"": 393.23}, ""Feyenoord"": {""bookmaker"": ""Smarkets"", ""odds"": 2.76, ""stake_pct"": 36.62, ""stake_amount"": 366.16}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Lazio vs AS Roma,Serie A - Italy,h2h,1.014,SURE,10.14,"{""AS Roma"": {""bookmaker"": ""1xBet"", ""odds"": 2.23, ""stake_pct"": 45.3, ""stake_amount"": 453.02}, ""Lazio"": {""bookmaker"": ""Unibet (SE)"", ""odds"": 3.55, ""stake_pct"": 28.46, ""stake_amount"": 284.58}, ""Draw"": {""bookmaker"": ""Unibet (SE)"", ""odds"": 3.85, ""stake_pct"": 26.24, ""stake_amount"": 262.4}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Napoli vs Club Brugge,UEFA Champions League,h2h,0.951,SURE,9.51,"{""Napoli"": {""bookmaker"": ""1xBet"", ""odds"": 1.85, ""stake_pct"": 54.57, ""stake_amount"": 545.73}, ""Club Brugge"": {""bookmaker"": ""Smarkets"", ""odds"": 4.3, ""stake_pct"": 23.48, ""stake_amount"": 234.79}, ""Draw"": {""bookmaker"": ""Smarkets"", ""odds"": 4.6, ""stake_pct"": 21.95, ""stake_amount"": 219.48}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Venezia vs Sassuolo,Serie A - Italy,h2h,0.944,SURE,9.44,"{""Draw"": {""bookmaker"": ""Unibet (SE)"", ""odds"": 3.7, ""stake_pct"": 27.28, ""stake_amount"": 272.85}, ""Venezia"": {""bookmaker"": ""Betfair"", ""odds"": 2.28, ""stake_pct"": 44.28, ""stake_amount"": 442.78}, ""Sassuolo"": {""bookmaker"": ""Smarkets"", ""odds"": 3.55, ""stake_pct"": 28.44, ""stake_amount"": 284.38}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Levante vs Alavés,La Liga - Spain,h2h,0.903,SURE,9.03,"{""Levante"": {""bookmaker"": ""Unibet (SE)"", ""odds"": 2.75, ""stake_pct"": 36.69, ""stake_amount"": 366.95}, ""Alavés"": {""bookmaker"": ""Matchbook"", ""odds"": 2.88, ""stake_pct"": 35.04, ""stake_amount"": 350.39}, ""Draw"": {""bookmaker"": ""1xBet"", ""odds"": 3.57, ""stake_pct"": 28.27, ""stake_amount"": 282.66}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Málaga vs Barcelona,La Liga - Spain,h2h,0.893,SURE,8.93,"{""Málaga"": {""bookmaker"": ""1xBet"", ""odds"": 16.0, ""stake_pct"": 6.31, ""stake_amount"": 63.06}, ""Barcelona"": {""bookmaker"": ""1xBet"", ""odds"": 1.2, ""stake_pct"": 84.08, ""stake_amount"": 840.84}, ""Draw"": {""bookmaker"": ""Betfair"", ""odds"": 10.5, ""stake_pct"": 9.61, ""stake_amount"": 96.1}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Borussia Dortmund vs Inter Milan,UEFA Champions League,h2h,0.837,SURE,8.37,"{""Borussia Dortmund"": {""bookmaker"": ""1xBet"", ""odds"": 2.65, ""stake_pct"": 38.05, ""stake_amount"": 380.54}, ""Draw"": {""bookmaker"": ""Smarkets"", ""odds"": 4.1, ""stake_pct"": 24.6, ""stake_amount"": 245.96}, ""Inter Milan"": {""bookmaker"": ""Smarkets"", ""odds"": 2.7, ""stake_pct"": 37.35, ""stake_amount"": 373.5}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Lyon vs Union Saint-Gilloise,UEFA Europa League,h2h,0.793,SURE,7.93,"{""Draw"": {""bookmaker"": ""Unibet (SE)"", ""odds"": 3.85, ""stake_pct"": 26.18, ""stake_amount"": 261.82}, ""Union Saint-Gilloise"": {""bookmaker"": ""Unibet (SE)"", ""odds"": 3.45, ""stake_pct"": 29.22, ""stake_amount"": 292.17}, ""Lyon"": {""bookmaker"": ""Betfair"", ""odds"": 2.26, ""stake_pct"": 44.6, ""stake_amount"": 446.01}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Werder Bremen vs Bayer Leverkusen,Bundesliga - Germany,h2h,0.752,SURE,7.52,"{""Bayer Leverkusen"": {""bookmaker"": ""1xBet"", ""odds"": 2.04, ""stake_pct"": 49.39, ""stake_amount"": 493.91}, ""Werder Bremen"": {""bookmaker"": ""Unibet (SE)"", ""odds"": 3.7, ""stake_pct"": 27.23, ""stake_amount"": 272.32}, ""Draw"": {""bookmaker"": ""1xBet"", ""odds"": 4.31, ""stake_pct"": 23.38, ""stake_amount"": 233.78}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Paris Saint Germain vs Paris FC,Ligue 1 - France,h2h,0.728,SURE,7.28,"{""Paris FC"": {""bookmaker"": ""Betfair"", ""odds"": 6.4, ""stake_pct"": 15.74, ""stake_amount"": 157.4}, ""Paris Saint Germain"": {""bookmaker"": ""1xBet"", ""odds"": 1.52, ""stake_pct"": 66.27, ""stake_amount"": 662.72}, ""Draw"": {""bookmaker"": ""Betfair"", ""odds"": 5.6, ""stake_pct"": 17.99, ""stake_amount"": 179.88}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Sevilla vs Málaga,La Liga - Spain,h2h,0.595,SURE,5.95,"{""Málaga"": {""bookmaker"": ""Smarkets"", ""odds"": 8.4, ""stake_pct"": 11.98, ""stake_amount"": 119.76}, ""Sevilla"": {""bookmaker"": ""1xBet"", ""odds"": 1.5, ""stake_pct"": 67.07, ""stake_amount"": 670.66}, ""Draw"": {""bookmaker"": ""Smarkets"", ""odds"": 4.8, ""stake_pct"": 20.96, ""stake_amount"": 209.58}}"
+2026-12-06 16:51 UTC,ARBITRAGE,VfB Stuttgart vs Lille,UEFA Champions League,h2h,0.532,SURE,5.32,"{""VfB Stuttgart"": {""bookmaker"": ""Smarkets"", ""odds"": 1.8, ""stake_pct"": 55.85, ""stake_amount"": 558.53}, ""Lille"": {""bookmaker"": ""1xBet"", ""odds"": 4.51, ""stake_pct"": 22.29, ""stake_amount"": 222.92}, ""Draw"": {""bookmaker"": ""Unibet (NL)"", ""odds"": 4.6, ""stake_pct"": 21.86, ""stake_amount"": 218.55}}"
+2026-12-06 16:51 UTC,ARBITRAGE,Brest vs Troyes,Ligue 1 - France,h2h,0.528,SURE,5.28,"{""Troyes"": {""bookmaker"": ""Betfair"", ""odds"": 4.7, ""stake_pct"": 21.39, ""stake_amount"": 213.89}, ""Brest"": {""bookmaker"": ""Coral"", ""odds"": 1.91, ""stake_pct"": 52.63, ""stake_amount"": 526.34}, ""Draw"": {""bookmaker"": ""Pinnacle"", ""odds"": 3.87, ""stake_pct"": 25.98, ""stake_amount"": 259.77}}"
+2026-12-06 16:51 UTC,VALUE_BET,Elversberg vs VfB Stuttgart,Bundesliga - Germany,h2h,78.19,ALTA,50.0,Elversberg@2.84 (Pinnacle)
+2026-12-06 16:51 UTC,VALUE_BET,Elversberg vs VfB Stuttgart,Bundesliga - Germany,h2h,63.14,ALTA,50.0,Elversberg@2.6 (Sky Bet)
+2026-12-06 16:51 UTC,VALUE_BET,Rennes vs Brest,Ligue 1 - France,h2h,49.89,ALTA,50.0,Rennes@3.2 (Betclic (FR))
+2026-12-06 16:51 UTC,VALUE_BET,Elversberg vs VfB Stuttgart,Bundesliga - Germany,totals,25.42,ALTA,49.65,Over 4.5@2.28 (Unibet (SE))
+2026-12-06 16:51 UTC,VALUE_BET,Elversberg vs VfB Stuttgart,Bundesliga - Germany,totals,25.42,ALTA,49.65,Over 4.5@2.28 (Grosvenor)
+2026-12-06 16:51 UTC,VALUE_BET,Elversberg vs VfB Stuttgart,Bundesliga - Germany,h2h,21.72,ALTA,50.0,Elversberg@1.94 (Unibet (SE))
+2026-12-06 16:51 UTC,VALUE_BET,Elversberg vs VfB Stuttgart,Bundesliga - Germany,h2h,21.72,ALTA,50.0,Elversberg@1.94 (Grosvenor)
+2026-12-06 16:51 UTC,VALUE_BET,Elversberg vs VfB Stuttgart,Bundesliga - Germany,h2h,21.1,ALTA,50.0,Elversberg@1.93 (Betfair)
+2026-12-06 16:51 UTC,VALUE_BET,Elversberg vs VfB Stuttgart,Bundesliga - Germany,h2h,20.47,ALTA,50.0,Elversberg@1.92 (Smarkets)
+2026-12-06 16:51 UTC,VALUE_BET,Elversberg vs VfB Stuttgart,Bundesliga - Germany,h2h,20.47,ALTA,50.0,Elversberg@1.92 (Betfair)
+2026-12-06 16:51 UTC,VALUE_BET,Rennes vs Brest,Ligue 1 - France,h2h,17.8,ALTA,11.41,Brest@4.9 (LiveScore Bet)
+2026-12-06 16:51 UTC,VALUE_BET,Rennes vs Brest,Ligue 1 - France,h2h,17.8,ALTA,11.41,Brest@4.9 (LeoVegas (SE))
+2026-12-06 16:51 UTC,VALUE_BET,Rennes vs Brest,Ligue 1 - France,h2h,17.8,ALTA,11.41,Brest@4.9 (Unibet (NL))
+2026-12-06 16:51 UTC,VALUE_BET,Elversberg vs VfB Stuttgart,Bundesliga - Germany,h2h,14.82,ALTA,44.65,Elversberg@1.83 (Paddy Power)
+2026-12-06 16:51 UTC,VALUE_BET,Rennes vs Brest,Ligue 1 - France,h2h,14.2,ALTA,9.46,Brest@4.75 (Grosvenor)
+2026-12-06 16:51 UTC,VALUE_BET,Elversberg vs VfB Stuttgart,Bundesliga - Germany,totals,13.33,ALTA,22.83,Under 4.5@2.46 (Matchbook)
+2026-12-06 16:51 UTC,VALUE_BET,Rennes vs Brest,Ligue 1 - France,h2h,12.99,ALTA,8.78,Brest@4.7 (PMU (FR))
+2026-12-06 16:51 UTC,VALUE_BET,Elversberg vs VfB Stuttgart,Bundesliga - Germany,h2h,12.94,ALTA,40.44,Elversberg@1.8 (Betway)
+2026-12-06 16:51 UTC,VALUE_BET,Elversberg vs VfB Stuttgart,Bundesliga - Germany,h2h,12.94,ALTA,40.44,Elversberg@1.8 (Nordic Bet)
+2026-12-06 16:51 UTC,VALUE_BET,Bournemouth vs Coventry City,EPL,h2h,12.22,ALTA,8.32,Draw@4.67 (1xBet)
+2026-12-06 16:51 UTC,VALUE_BET,Rennes vs Brest,Ligue 1 - France,h2h,10.59,ALTA,7.35,Brest@4.6 (Virgin Bet)
+2026-12-06 16:51 UTC,VALUE_BET,Rennes vs Brest,Ligue 1 - France,h2h,10.59,ALTA,7.35,Brest@4.6 (Unibet (SE))
+2026-12-06 16:51 UTC,VALUE_BET,Bournemouth vs Coventry City,EPL,h2h,10.53,ALTA,7.32,Draw@4.6 (Tipico)
+2026-12-06 16:51 UTC,VALUE_BET,Bournemouth vs Coventry City,EPL,h2h,9.33,ALTA,6.57,Draw@4.55 (Marathon Bet)
+2026-12-06 16:51 UTC,VALUE_BET,Tottenham Hotspur vs Arsenal,EPL,h2h,9.09,ALTA,5.82,Tottenham Hotspur@4.9 (Betfair)
+2026-12-06 16:51 UTC,VALUE_BET,Elversberg vs VfB Stuttgart,Bundesliga - Germany,h2h,8.55,ALTA,29.27,Elversberg@1.73 (Coral)
+2026-12-06 16:51 UTC,VALUE_BET,Bournemouth vs Coventry City,EPL,h2h,8.13,ALTA,5.81,Draw@4.5 (Betfred (UK))
+2026-12-06 16:51 UTC,VALUE_BET,Bournemouth vs Coventry City,EPL,h2h,8.13,ALTA,5.81,Draw@4.5 (Winamax (DE))
+2026-12-06 16:51 UTC,VALUE_BET,Bournemouth vs Coventry City,EPL,h2h,8.13,ALTA,5.81,Draw@4.5 (Bet Victor)
+2026-12-06 16:51 UTC,VALUE_BET,Bournemouth vs Coventry City,EPL,h2h,8.13,ALTA,5.81,Draw@4.5 (Betano (UK))
+2026-12-06 16:51 UTC,VALUE_BET,Leeds United vs Fulham,EPL,h2h,7.69,MEDIA,6.63,Draw@3.9 (1xBet)
+2026-12-06 16:51 UTC,VALUE_BET,Tottenham Hotspur vs Arsenal,EPL,h2h,6.86,MEDIA,4.51,Tottenham Hotspur@4.8 (Smarkets)
+2026-12-06 16:51 UTC,VALUE_BET,Athletic Bilbao vs Real Madrid,La Liga - Spain,totals,6.13,MEDIA,11.79,Under 2.5@2.3 (Matchbook)
+2026-12-06 16:51 UTC,VALUE_BET,Salzburg vs Sparta Prague,UEFA Europa League,h2h,6.03,MEDIA,5.38,Sparta Prague@3.8 (Smarkets)
+2026-12-06 16:51 UTC,VALUE_BET,Liverpool vs Leeds United,EPL,h2h,5.96,MEDIA,4.02,Leeds United@4.7 (Unibet (NL))
+2026-12-06 16:51 UTC,VALUE_BET,Liverpool vs Leeds United,EPL,h2h,5.96,MEDIA,4.02,Leeds United@4.7 (Unibet (SE))
+2026-12-06 16:51 UTC,VALUE_BET,Bournemouth vs Coventry City,EPL,h2h,5.73,MEDIA,4.21,Draw@4.4 (Paddy Power)
+2026-12-06 16:51 UTC,VALUE_BET,Bournemouth vs Coventry City,EPL,h2h,5.73,MEDIA,4.21,Draw@4.4 (MyBookie.ag)
+2026-12-06 16:51 UTC,VALUE_BET,Athletic Bilbao vs Real Madrid,La Liga - Spain,h2h,5.56,MEDIA,4.35,Real Madrid@4.2 (BoyleSports)
+2026-12-06 16:51 UTC,VALUE_BET,Athletic Bilbao vs Real Madrid,La Liga - Spain,h2h,5.51,MEDIA,12.76,Draw@2.08 (Betfair)
+2026-12-06 16:51 UTC,VALUE_BET,Brentford vs Newcastle United,EPL,h2h,5.45,MEDIA,4.41,Draw@4.09 (1xBet)
+2026-12-06 16:51 UTC,VALUE_BET,Brest vs Troyes,Ligue 1 - France,h2h,5.13,MEDIA,3.47,Troyes@4.7 (Betfair)
+2026-12-06 16:51 UTC,VALUE_BET,Brest vs Troyes,Ligue 1 - France,h2h,5.13,MEDIA,3.47,Troyes@4.7 (Betfair)
+2026-12-06 16:51 UTC,VALUE_BET,Tottenham Hotspur vs Arsenal,EPL,h2h,5.03,MEDIA,4.83,Draw@3.6 (Sky Bet)
+2026-12-06 16:51 UTC,VALUE_BET,Leeds United vs Fulham,EPL,h2h,4.92,BASSA,4.4,Draw@3.8 (Marathon Bet)
+2026-12-06 16:51 UTC,VALUE_BET,Fulham vs Brentford,EPL,h2h,4.66,BASSA,5.82,Fulham@3.0 (Betfair)
+2026-12-06 16:51 UTC,VALUE_BET,Fulham vs Brentford,EPL,h2h,4.66,BASSA,5.82,Fulham@3.0 (Betfair)
+2026-12-06 16:51 UTC,VALUE_BET,Fulham vs Brentford,EPL,h2h,4.66,BASSA,5.82,Fulham@3.0 (Matchbook)
+2026-12-06 16:51 UTC,VALUE_BET,Tottenham Hotspur vs Arsenal,EPL,h2h,4.63,BASSA,3.13,Tottenham Hotspur@4.7 (Tipico)
+2026-12-06 16:51 UTC,VALUE_BET,Bournemouth vs Coventry City,EPL,h2h,4.53,BASSA,3.38,Draw@4.35 (Unibet (UK))
+2026-12-06 16:51 UTC,VALUE_BET,AC Milan vs Sunderland,UEFA Europa League,h2h,4.26,BASSA,2.88,Sunderland@4.7 (Smarkets)
+2026-12-06 16:51 UTC,VALUE_BET,AC Milan vs Sunderland,UEFA Europa League,h2h,4.26,BASSA,2.88,Sunderland@4.7 (Betfair)
+2026-12-06 16:51 UTC,VALUE_BET,AC Milan vs Sunderland,UEFA Europa League,h2h,4.26,BASSA,2.88,Sunderland@4.7 (Betfair)
+2026-12-06 16:51 UTC,VALUE_BET,AC Milan vs Sunderland,UEFA Europa League,h2h,4.26,BASSA,2.88,Sunderland@4.7 (Matchbook)
+2026-12-06 16:51 UTC,VALUE_BET,Werder Bremen vs Bayer Leverkusen,Bundesliga - Germany,h2h,4.25,BASSA,3.93,Werder Bremen@3.7 (Unibet (SE))
+2026-12-06 16:51 UTC,VALUE_BET,Bournemouth vs Coventry City,EPL,h2h,4.05,BASSA,3.04,Draw@4.33 (Betway)
+2026-12-06 16:51 UTC,VALUE_BET,Bournemouth vs Coventry City,EPL,h2h,4.05,BASSA,3.04,Draw@4.33 (LeoVegas)
+2026-12-06 16:51 UTC,VALUE_BET,Bournemouth vs Coventry City,EPL,h2h,4.05,BASSA,3.04,Draw@4.33 (Sky Bet)
+2026-12-06 16:51 UTC,VALUE_BET,Fulham vs Brentford,EPL,h2h,3.96,BASSA,5.0,Fulham@2.98 (Smarkets)
+2026-12-06 16:51 UTC,VALUE_BET,1. FC Köln vs RB Leipzig,Bundesliga - Germany,h2h,3.95,BASSA,3.29,1. FC Köln@4.0 (Unibet (SE))
+2026-12-06 16:51 UTC,VALUE_BET,Athletic Bilbao vs Real Madrid,La Liga - Spain,h2h,3.79,BASSA,2.87,Athletic Bilbao@4.3 (Tipico)
+2026-12-06 16:51 UTC,VALUE_BET,Elversberg vs VfB Stuttgart,Bundesliga - Germany,totals,3.66,BASSA,7.31,Under 4.5@2.25 (Unibet (NL))
+2026-12-06 16:51 UTC,VALUE_BET,Leeds United vs Fulham,EPL,h2h,3.54,BASSA,3.22,Draw@3.75 (Betfred (UK))
+2026-12-06 16:51 UTC,VALUE_BET,Rennes vs Brest,Ligue 1 - France,h2h,3.38,BASSA,2.56,Brest@4.3 (Smarkets)
+2026-12-06 16:51 UTC,VALUE_BET,Bournemouth vs Coventry City,EPL,h2h,3.33,BASSA,2.52,Draw@4.3 (Codere (IT))
+2026-12-06 16:51 UTC,VALUE_BET,Aston Villa vs Paris Saint Germain,UEFA Champions League,totals,3.24,BASSA,6.32,Over 3.5@2.28 (Matchbook)
+2026-12-06 16:51 UTC,VALUE_BET,Brentford vs Newcastle United,EPL,h2h,3.13,BASSA,2.6,Draw@4.0 (Bet Victor)
+2026-12-06 16:51 UTC,VALUE_BET,Brentford vs Newcastle United,EPL,h2h,3.13,BASSA,2.6,Draw@4.0 (Betano (UK))
+2026-12-06 16:51 UTC,VALUE_BET,Brentford vs Newcastle United,EPL,h2h,3.13,BASSA,2.6,Draw@4.0 (Tipico)
+2026-12-06 16:51 UTC,VALUE_BET,Athletic Bilbao vs Real Madrid,La Liga - Spain,h2h,3.05,BASSA,2.46,Real Madrid@4.1 (Grosvenor)
+2026-12-06 16:51 UTC,VALUE_BET,Athletic Bilbao vs Real Madrid,La Liga - Spain,h2h,3.05,BASSA,2.46,Real Madrid@4.1 (Unibet (NL))
