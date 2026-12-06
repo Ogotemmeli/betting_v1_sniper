@@ -1,75 +1,107 @@
 {
-  "timestamp": "2026-12-06 16:51 UTC",
+  "timestamp": "2026-12-06 23:05 UTC",
   "version": "v1-sniper",
   "sport": "football_only",
   "arbitrages_found": 23,
-  "value_bets_found": 71,
-  "best_arb_margin": 4.858,
-  "best_value_edge": 78.19,
+  "value_bets_found": 165,
+  "best_arb_margin": 2.902,
+  "best_value_edge": 16.78,
   "arbitrages": [
     {
       "type": "ARBITRAGE",
-      "event_id": "59e9722830fbf906910c1526eddf110c",
-      "league": "La Liga - Spain",
-      "match": "Athletic Bilbao vs Real Madrid",
-      "commence": "2026-12-06T15:15:00Z",
+      "event_id": "2de9daab886f1298c62e23c7439b5a81",
+      "league": "UEFA Champions League",
+      "match": "VfB Stuttgart vs Lille",
+      "commence": "2026-12-09T20:00:00Z",
       "market": "h2h",
-      "margin_pct": 4.858,
-      "guaranteed_profit": 48.58,
+      "margin_pct": 2.902,
+      "guaranteed_profit": 29.02,
       "stakes": {
-        "Real Madrid": {
-          "bookmaker": "BoyleSports",
-          "odds": 4.2,
-          "stake_pct": 25.03,
-          "stake_amount": 250.25
-        },
-        "Athletic Bilbao": {
-          "bookmaker": "Tipico",
-          "odds": 4.3,
-          "stake_pct": 24.44,
-          "stake_amount": 244.43
+        "Lille": {
+          "bookmaker": "Unibet (NL)",
+          "odds": 4.4,
+          "stake_pct": 23.41,
+          "stake_amount": 234.07
         },
         "Draw": {
+          "bookmaker": "Unibet (NL)",
+          "odds": 4.6,
+          "stake_pct": 22.39,
+          "stake_amount": 223.89
+        },
+        "VfB Stuttgart": {
           "bookmaker": "Betfair",
-          "odds": 2.08,
-          "stake_pct": 50.53,
-          "stake_amount": 505.32
+          "odds": 1.9,
+          "stake_pct": 54.2,
+          "stake_amount": 542.05
         }
       },
-      "num_bookmakers": 32,
-      "found_at": "2026-12-06T16:51:12.484422+00:00"
+      "num_bookmakers": 38,
+      "found_at": "2026-12-06T23:05:12.296902+00:00"
     },
     {
       "type": "ARBITRAGE",
-      "event_id": "cd691e8b28d5b604d02299341205b52c",
-      "league": "EPL",
-      "match": "Tottenham Hotspur vs Arsenal",
-      "commence": "2026-12-06T16:30:00Z",
+      "event_id": "87632464088d5ba058a6778feb2dc1a7",
+      "league": "UEFA Champions League",
+      "match": "Bayern Munich vs Slavia Praha",
+      "commence": "2026-12-08T20:00:00Z",
       "market": "h2h",
-      "margin_pct": 3.034,
-      "guaranteed_profit": 30.34,
+      "margin_pct": 2.143,
+      "guaranteed_profit": 21.43,
       "stakes": {
-        "Arsenal": {
-          "bookmaker": "Ladbrokes",
-          "odds": 2.05,
-          "stake_pct": 50.31,
-          "stake_amount": 503.07
+        "Slavia Praha": {
+          "bookmaker": "Betfair",
+          "odds": 20.0,
+          "stake_pct": 5.11,
+          "stake_amount": 51.09
+        },
+        "Bayern Munich": {
+          "bookmaker": "GTbets",
+          "odds": 1.2,
+          "stake_pct": 85.16,
+          "stake_amount": 851.58
         },
         "Draw": {
-          "bookmaker": "Sky Bet",
-          "odds": 3.6,
-          "stake_pct": 28.65,
-          "stake_amount": 286.47
-        },
-        "Tottenham Hotspur": {
           "bookmaker": "Betfair",
-          "odds": 4.9,
-          "stake_pct": 21.05,
-          "stake_amount": 210.47
+          "odds": 10.5,
+          "stake_pct": 9.73,
+          "stake_amount": 97.32
         }
       },
-      "num_bookmakers": 35,
-      "found_at": "2026-12-06T16:51:12.482071+00:00"
+      "num_bookmakers": 39,
+      "found_at": "2026-12-06T23:05:12.295625+00:00"
+    },
+    {
+      "type": "ARBITRAGE",
+      "event_id": "d8cb57580af2597eaa8fff65dce6c22f",
+      "league": "Bundesliga - Germany",
+      "match": "Borussia Dortmund vs Augsburg",
+      "commence": "2026-12-12T14:30:00Z",
+      "market": "h2h",
+      "margin_pct": 1.732,
+      "guaranteed_profit": 17.32,
+      "stakes": {
+        "Draw": {
+          "bookmaker": "Unibet (SE)",
+          "odds": 5.4,
+          "stake_pct": 18.84,
+          "stake_amount": 188.45
+        },
+        "Borussia Dortmund": {
+          "bookmaker": "Betfair",
+          "odds": 1.54,
+          "stake_pct": 66.08,
+          "stake_amount": 660.79
+        },
+        "Augsburg": {
+          "bookmaker": "Unibet (SE)",
+          "odds": 6.75,
+          "stake_pct": 15.08,
+          "stake_amount": 150.76
+        }
+      },
+      "num_bookmakers": 40,
+      "found_at": "2026-12-06T23:05:12.292317+00:00"
     },
     {
       "type": "ARBITRAGE",
@@ -78,62 +110,30 @@
       "match": "Real Sociedad vs Torreense",
       "commence": "2026-12-10T20:00:00Z",
       "market": "h2h",
-      "margin_pct": 2.074,
-      "guaranteed_profit": 20.74,
+      "margin_pct": 1.727,
+      "guaranteed_profit": 17.27,
       "stakes": {
-        "Torreense": {
-          "bookmaker": "Betfair",
-          "odds": 16.5,
-          "stake_pct": 6.19,
-          "stake_amount": 61.89
-        },
-        "Draw": {
-          "bookmaker": "Unibet (NL)",
-          "odds": 8.0,
-          "stake_pct": 12.76,
-          "stake_amount": 127.65
-        },
         "Real Sociedad": {
           "bookmaker": "1xBet",
-          "odds": 1.26,
-          "stake_pct": 81.05,
-          "stake_amount": 810.46
+          "odds": 1.24,
+          "stake_pct": 82.06,
+          "stake_amount": 820.62
+        },
+        "Torreense": {
+          "bookmaker": "Betfair",
+          "odds": 19.5,
+          "stake_pct": 5.22,
+          "stake_amount": 52.18
+        },
+        "Draw": {
+          "bookmaker": "Smarkets",
+          "odds": 8.0,
+          "stake_pct": 12.72,
+          "stake_amount": 127.2
         }
       },
       "num_bookmakers": 35,
-      "found_at": "2026-12-06T16:51:12.490070+00:00"
-    },
-    {
-      "type": "ARBITRAGE",
-      "event_id": "801891db3ea7475f18fd0a6454759397",
-      "league": "EPL",
-      "match": "Fulham vs Brentford",
-      "commence": "2026-12-12T15:00:00Z",
-      "market": "h2h",
-      "margin_pct": 1.904,
-      "guaranteed_profit": 19.04,
-      "stakes": {
-        "Fulham": {
-          "bookmaker": "Betfair",
-          "odds": 3.0,
-          "stake_pct": 33.98,
-          "stake_amount": 339.8
-        },
-        "Brentford": {
-          "bookmaker": "Unibet (SE)",
-          "odds": 2.65,
-          "stake_pct": 38.47,
-          "stake_amount": 384.68
-        },
-        "Draw": {
-          "bookmaker": "Unibet (SE)",
-          "odds": 3.7,
-          "stake_pct": 27.55,
-          "stake_amount": 275.52
-        }
-      },
-      "num_bookmakers": 40,
-      "found_at": "2026-12-06T16:51:12.482210+00:00"
+      "found_at": "2026-12-06T23:05:12.298876+00:00"
     },
     {
       "type": "ARBITRAGE",
@@ -145,11 +145,11 @@
       "margin_pct": 1.677,
       "guaranteed_profit": 16.77,
       "stakes": {
-        "TSG Hoffenheim": {
+        "Draw": {
           "bookmaker": "Unibet (SE)",
-          "odds": 6.4,
-          "stake_pct": 15.89,
-          "stake_amount": 158.92
+          "odds": 5.5,
+          "stake_pct": 18.49,
+          "stake_amount": 184.92
         },
         "Bayern Munich": {
           "bookmaker": "1xBet",
@@ -157,217 +157,217 @@
           "stake_pct": 65.62,
           "stake_amount": 656.17
         },
-        "Draw": {
+        "TSG Hoffenheim": {
           "bookmaker": "Unibet (SE)",
-          "odds": 5.5,
-          "stake_pct": 18.49,
-          "stake_amount": 184.92
+          "odds": 6.4,
+          "stake_pct": 15.89,
+          "stake_amount": 158.92
         }
       },
       "num_bookmakers": 37,
-      "found_at": "2026-12-06T16:51:12.486181+00:00"
+      "found_at": "2026-12-06T23:05:12.292904+00:00"
     }
   ],
   "value_bets": [
     {
       "type": "VALUE_BET",
-      "event_id": "a1b1684ab8d51cc6692d6337106459ce",
-      "league": "Bundesliga - Germany",
-      "match": "Elversberg vs VfB Stuttgart",
-      "commence": "2026-12-06T16:30:00Z",
+      "event_id": "4e063d889e9d5d8bc623315204500961",
+      "league": "La Liga - Spain",
+      "match": "Sevilla vs Real Racing Club de Santander",
+      "commence": "2026-12-19T13:00:00Z",
       "market": "h2h",
-      "outcome": "Elversberg",
+      "outcome": "Draw",
+      "bookmaker": "Tipico",
+      "odds": 4.9,
+      "fair_odds": 4.196,
+      "true_prob_pct": 23.83,
+      "implied_prob_pct": 20.41,
+      "edge_pct": 16.78,
+      "kelly_stake_pct": 1.08,
+      "suggested_stake": 10.76,
+      "expected_value": 16.78,
+      "confidence": "ALTA",
+      "found_at": "2026-12-06T23:05:12.291371+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "4e063d889e9d5d8bc623315204500961",
+      "league": "La Liga - Spain",
+      "match": "Sevilla vs Real Racing Club de Santander",
+      "commence": "2026-12-19T13:00:00Z",
+      "market": "h2h",
+      "outcome": "Draw",
+      "bookmaker": "1xBet",
+      "odds": 4.75,
+      "fair_odds": 4.196,
+      "true_prob_pct": 23.83,
+      "implied_prob_pct": 21.05,
+      "edge_pct": 13.2,
+      "kelly_stake_pct": 0.88,
+      "suggested_stake": 8.8,
+      "expected_value": 13.2,
+      "confidence": "ALTA",
+      "found_at": "2026-12-06T23:05:12.291362+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "b6df888a4e89e3e431437e7d5bc8c56b",
+      "league": "La Liga - Spain",
+      "match": "Alavés vs Elche CF",
+      "commence": "2026-12-20T17:30:00Z",
+      "market": "h2h",
+      "outcome": "Elche CF",
+      "bookmaker": "1xBet",
+      "odds": 4.64,
+      "fair_odds": 4.111,
+      "true_prob_pct": 24.33,
+      "implied_prob_pct": 21.55,
+      "edge_pct": 12.87,
+      "kelly_stake_pct": 0.88,
+      "suggested_stake": 8.84,
+      "expected_value": 12.87,
+      "confidence": "ALTA",
+      "found_at": "2026-12-06T23:05:12.291862+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "4e063d889e9d5d8bc623315204500961",
+      "league": "La Liga - Spain",
+      "match": "Sevilla vs Real Racing Club de Santander",
+      "commence": "2026-12-19T13:00:00Z",
+      "market": "h2h",
+      "outcome": "Draw",
       "bookmaker": "Pinnacle",
-      "odds": 2.84,
-      "fair_odds": 1.594,
-      "true_prob_pct": 62.74,
-      "implied_prob_pct": 35.21,
-      "edge_pct": 78.19,
-      "kelly_stake_pct": 5.0,
-      "suggested_stake": 50.0,
-      "expected_value": 78.19,
+      "odds": 4.73,
+      "fair_odds": 4.196,
+      "true_prob_pct": 23.83,
+      "implied_prob_pct": 21.14,
+      "edge_pct": 12.73,
+      "kelly_stake_pct": 0.85,
+      "suggested_stake": 8.53,
+      "expected_value": 12.73,
       "confidence": "ALTA",
-      "found_at": "2026-12-06T16:51:12.485491+00:00"
+      "found_at": "2026-12-06T23:05:12.291357+00:00"
     },
     {
       "type": "VALUE_BET",
-      "event_id": "a1b1684ab8d51cc6692d6337106459ce",
-      "league": "Bundesliga - Germany",
-      "match": "Elversberg vs VfB Stuttgart",
-      "commence": "2026-12-06T16:30:00Z",
+      "event_id": "4e063d889e9d5d8bc623315204500961",
+      "league": "La Liga - Spain",
+      "match": "Sevilla vs Real Racing Club de Santander",
+      "commence": "2026-12-19T13:00:00Z",
       "market": "h2h",
-      "outcome": "Elversberg",
+      "outcome": "Draw",
+      "bookmaker": "Winamax (DE)",
+      "odds": 4.7,
+      "fair_odds": 4.196,
+      "true_prob_pct": 23.83,
+      "implied_prob_pct": 21.28,
+      "edge_pct": 12.01,
+      "kelly_stake_pct": 0.81,
+      "suggested_stake": 8.12,
+      "expected_value": 12.01,
+      "confidence": "ALTA",
+      "found_at": "2026-12-06T23:05:12.291348+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "592b678b0f51776333175cc4990ca4fd",
+      "league": "Bundesliga - Germany",
+      "match": "FSV Mainz 05 vs 1. FC Köln",
+      "commence": "2026-12-19T14:30:00Z",
+      "market": "h2h",
+      "outcome": "Draw",
+      "bookmaker": "1xBet",
+      "odds": 4.42,
+      "fair_odds": 3.951,
+      "true_prob_pct": 25.31,
+      "implied_prob_pct": 22.62,
+      "edge_pct": 11.88,
+      "kelly_stake_pct": 0.87,
+      "suggested_stake": 8.68,
+      "expected_value": 11.88,
+      "confidence": "ALTA",
+      "found_at": "2026-12-06T23:05:12.293226+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "28bfbdee12aebdbb2d7447d3b355f1ef",
+      "league": "La Liga - Spain",
+      "match": "Rayo Vallecano vs Málaga",
+      "commence": "2026-12-20T13:00:00Z",
+      "market": "h2h",
+      "outcome": "Málaga",
+      "bookmaker": "Paddy Power",
+      "odds": 5.0,
+      "fair_odds": 4.483,
+      "true_prob_pct": 22.31,
+      "implied_prob_pct": 20.0,
+      "edge_pct": 11.54,
+      "kelly_stake_pct": 0.72,
+      "suggested_stake": 7.21,
+      "expected_value": 11.54,
+      "confidence": "ALTA",
+      "found_at": "2026-12-06T23:05:12.291656+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "28bfbdee12aebdbb2d7447d3b355f1ef",
+      "league": "La Liga - Spain",
+      "match": "Rayo Vallecano vs Málaga",
+      "commence": "2026-12-20T13:00:00Z",
+      "market": "h2h",
+      "outcome": "Málaga",
+      "bookmaker": "Betfred (UK)",
+      "odds": 5.0,
+      "fair_odds": 4.483,
+      "true_prob_pct": 22.31,
+      "implied_prob_pct": 20.0,
+      "edge_pct": 11.54,
+      "kelly_stake_pct": 0.72,
+      "suggested_stake": 7.21,
+      "expected_value": 11.54,
+      "confidence": "ALTA",
+      "found_at": "2026-12-06T23:05:12.291672+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "28bfbdee12aebdbb2d7447d3b355f1ef",
+      "league": "La Liga - Spain",
+      "match": "Rayo Vallecano vs Málaga",
+      "commence": "2026-12-20T13:00:00Z",
+      "market": "h2h",
+      "outcome": "Málaga",
+      "bookmaker": "Unibet (UK)",
+      "odds": 5.0,
+      "fair_odds": 4.483,
+      "true_prob_pct": 22.31,
+      "implied_prob_pct": 20.0,
+      "edge_pct": 11.54,
+      "kelly_stake_pct": 0.72,
+      "suggested_stake": 7.21,
+      "expected_value": 11.54,
+      "confidence": "ALTA",
+      "found_at": "2026-12-06T23:05:12.291683+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "28bfbdee12aebdbb2d7447d3b355f1ef",
+      "league": "La Liga - Spain",
+      "match": "Rayo Vallecano vs Málaga",
+      "commence": "2026-12-20T13:00:00Z",
+      "market": "h2h",
+      "outcome": "Málaga",
       "bookmaker": "Sky Bet",
-      "odds": 2.6,
-      "fair_odds": 1.594,
-      "true_prob_pct": 62.74,
-      "implied_prob_pct": 38.46,
-      "edge_pct": 63.14,
-      "kelly_stake_pct": 5.0,
-      "suggested_stake": 50.0,
-      "expected_value": 63.14,
+      "odds": 5.0,
+      "fair_odds": 4.483,
+      "true_prob_pct": 22.31,
+      "implied_prob_pct": 20.0,
+      "edge_pct": 11.54,
+      "kelly_stake_pct": 0.72,
+      "suggested_stake": 7.21,
+      "expected_value": 11.54,
       "confidence": "ALTA",
-      "found_at": "2026-12-06T16:51:12.485499+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "3160c4ebce077755037d4ff63025fca5",
-      "league": "Ligue 1 - France",
-      "match": "Rennes vs Brest",
-      "commence": "2026-12-06T16:15:00Z",
-      "market": "h2h",
-      "outcome": "Rennes",
-      "bookmaker": "Betclic (FR)",
-      "odds": 3.2,
-      "fair_odds": 2.135,
-      "true_prob_pct": 46.84,
-      "implied_prob_pct": 31.25,
-      "edge_pct": 49.89,
-      "kelly_stake_pct": 5.0,
-      "suggested_stake": 50.0,
-      "expected_value": 49.89,
-      "confidence": "ALTA",
-      "found_at": "2026-12-06T16:51:12.486409+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "a1b1684ab8d51cc6692d6337106459ce",
-      "league": "Bundesliga - Germany",
-      "match": "Elversberg vs VfB Stuttgart",
-      "commence": "2026-12-06T16:30:00Z",
-      "market": "totals",
-      "outcome": "Over 4.5",
-      "bookmaker": "Unibet (SE)",
-      "odds": 2.28,
-      "fair_odds": 1.818,
-      "true_prob_pct": 55.01,
-      "implied_prob_pct": 43.86,
-      "edge_pct": 25.42,
-      "kelly_stake_pct": 4.96,
-      "suggested_stake": 49.65,
-      "expected_value": 25.42,
-      "confidence": "ALTA",
-      "found_at": "2026-12-06T16:51:12.485563+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "a1b1684ab8d51cc6692d6337106459ce",
-      "league": "Bundesliga - Germany",
-      "match": "Elversberg vs VfB Stuttgart",
-      "commence": "2026-12-06T16:30:00Z",
-      "market": "totals",
-      "outcome": "Over 4.5",
-      "bookmaker": "Grosvenor",
-      "odds": 2.28,
-      "fair_odds": 1.818,
-      "true_prob_pct": 55.01,
-      "implied_prob_pct": 43.86,
-      "edge_pct": 25.42,
-      "kelly_stake_pct": 4.96,
-      "suggested_stake": 49.65,
-      "expected_value": 25.42,
-      "confidence": "ALTA",
-      "found_at": "2026-12-06T16:51:12.485567+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "a1b1684ab8d51cc6692d6337106459ce",
-      "league": "Bundesliga - Germany",
-      "match": "Elversberg vs VfB Stuttgart",
-      "commence": "2026-12-06T16:30:00Z",
-      "market": "h2h",
-      "outcome": "Elversberg",
-      "bookmaker": "Unibet (SE)",
-      "odds": 1.94,
-      "fair_odds": 1.594,
-      "true_prob_pct": 62.74,
-      "implied_prob_pct": 51.55,
-      "edge_pct": 21.72,
-      "kelly_stake_pct": 5.0,
-      "suggested_stake": 50.0,
-      "expected_value": 21.72,
-      "confidence": "ALTA",
-      "found_at": "2026-12-06T16:51:12.485524+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "a1b1684ab8d51cc6692d6337106459ce",
-      "league": "Bundesliga - Germany",
-      "match": "Elversberg vs VfB Stuttgart",
-      "commence": "2026-12-06T16:30:00Z",
-      "market": "h2h",
-      "outcome": "Elversberg",
-      "bookmaker": "Grosvenor",
-      "odds": 1.94,
-      "fair_odds": 1.594,
-      "true_prob_pct": 62.74,
-      "implied_prob_pct": 51.55,
-      "edge_pct": 21.72,
-      "kelly_stake_pct": 5.0,
-      "suggested_stake": 50.0,
-      "expected_value": 21.72,
-      "confidence": "ALTA",
-      "found_at": "2026-12-06T16:51:12.485527+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "a1b1684ab8d51cc6692d6337106459ce",
-      "league": "Bundesliga - Germany",
-      "match": "Elversberg vs VfB Stuttgart",
-      "commence": "2026-12-06T16:30:00Z",
-      "market": "h2h",
-      "outcome": "Elversberg",
-      "bookmaker": "Betfair",
-      "odds": 1.93,
-      "fair_odds": 1.594,
-      "true_prob_pct": 62.74,
-      "implied_prob_pct": 51.81,
-      "edge_pct": 21.1,
-      "kelly_stake_pct": 5.0,
-      "suggested_stake": 50.0,
-      "expected_value": 21.1,
-      "confidence": "ALTA",
-      "found_at": "2026-12-06T16:51:12.485513+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "a1b1684ab8d51cc6692d6337106459ce",
-      "league": "Bundesliga - Germany",
-      "match": "Elversberg vs VfB Stuttgart",
-      "commence": "2026-12-06T16:30:00Z",
-      "market": "h2h",
-      "outcome": "Elversberg",
-      "bookmaker": "Smarkets",
-      "odds": 1.92,
-      "fair_odds": 1.594,
-      "true_prob_pct": 62.74,
-      "implied_prob_pct": 52.08,
-      "edge_pct": 20.47,
-      "kelly_stake_pct": 5.0,
-      "suggested_stake": 50.0,
-      "expected_value": 20.47,
-      "confidence": "ALTA",
-      "found_at": "2026-12-06T16:51:12.485495+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "a1b1684ab8d51cc6692d6337106459ce",
-      "league": "Bundesliga - Germany",
-      "match": "Elversberg vs VfB Stuttgart",
-      "commence": "2026-12-06T16:30:00Z",
-      "market": "h2h",
-      "outcome": "Elversberg",
-      "bookmaker": "Betfair",
-      "odds": 1.92,
-      "fair_odds": 1.594,
-      "true_prob_pct": 62.74,
-      "implied_prob_pct": 52.08,
-      "edge_pct": 20.47,
-      "kelly_stake_pct": 5.0,
-      "suggested_stake": 50.0,
-      "expected_value": 20.47,
-      "confidence": "ALTA",
-      "found_at": "2026-12-06T16:51:12.485509+00:00"
+      "found_at": "2026-12-06T23:05:12.291688+00:00"
     }
   ]
 }
